@@ -1,0 +1,33 @@
+{
+  "combat_class_guibing": {
+    "files": [
+      {
+        "type": "atlas",
+        "key": "gu_creature_guibing",
+        "textureURL": "assets/gu/gu_creature_guibing.webp",
+        "atlasURL": "assets/gu/gu_creature_guibing.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_guibing_0",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_guibing_0.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_guibing_0.json"
+      },
+      {
+        "type": "image",
+        "key": "opgu_guibing_creator",
+        "url": "assets/_atlas_lo/combat_class_guibing/opgu_guibing_creator.webp"
+      },
+      {
+        "type": "image",
+        "key": "vfx_guibing_residue_decal",
+        "url": "assets/_atlas_lo/combat_class_guibing/vfx_guibing_residue_decal.webp"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_guibing_rise",
+        "url": "assets/audio/sfx_guibing_rise.ogg"
+      }
+    ]
+  }
+}

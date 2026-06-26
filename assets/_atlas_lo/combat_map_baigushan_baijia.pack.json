@@ -1,0 +1,76 @@
+{
+  "combat_map_baigushan_baijia": {
+    "files": [
+      {
+        "type": "image",
+        "key": "boundary_baigushan_skull_pillar",
+        "url": "assets/_atlas_lo/combat_map_baigushan_baijia/boundary_baigushan_skull_pillar.webp"
+      },
+      {
+        "type": "image",
+        "key": "tile_baigushan_bone_corridor",
+        "url": "assets/_atlas_lo/combat_map_baigushan_baijia/tile_baigushan_bone_corridor.webp"
+      },
+      {
+        "type": "image",
+        "key": "tile_baigushan_ritual_floor",
+        "url": "assets/_atlas_lo/combat_map_baigushan_baijia/tile_baigushan_ritual_floor.webp"
+      },
+      {
+        "type": "image",
+        "key": "tile_baigushan_blood_stone",
+        "url": "assets/_atlas_lo/combat_map_baigushan_baijia/tile_baigushan_blood_stone.webp"
+      },
+      {
+        "type": "image",
+        "key": "room_baigu_ritual",
+        "url": "assets/_atlas_lo/combat_map_baigushan_baijia/room_baigu_ritual.webp"
+      },
+      {
+        "type": "json",
+        "key": "sprite-manifest-baigushan_baijia",
+        "url": "assets/sprites/baigushan_baijia.json"
+      },
+      {
+        "type": "image",
+        "key": "baigushan_baijia__p0",
+        "url": "assets/sprites/baigushan_baijia__p0.webp"
+      },
+      {
+        "type": "image",
+        "key": "boundary_baigushan_bone_arch",
+        "url": "assets/_atlas_lo/combat_map_baigushan_baijia/boundary_baigushan_bone_arch.webp"
+      },
+      {
+        "type": "image",
+        "key": "boundary_baigushan_iron_banner",
+        "url": "assets/_atlas_lo/combat_map_baigushan_baijia/boundary_baigushan_iron_banner.webp"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_baigushan_mid_boss_death",
+        "url": "assets/audio/sfx_baigushan_mid_boss_death.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_baigushan_trap_detonate",
+        "url": "assets/audio/sfx_baigushan_trap_detonate.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_baigushan_wuzu_swoop",
+        "url": "assets/audio/sfx_baigushan_wuzu_swoop.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_baigushan_critical_strike",
+        "url": "assets/audio/sfx_baigushan_critical_strike.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_baigushan_roubai_pickup",
+        "url": "assets/audio/sfx_baigushan_roubai_pickup.ogg"
+      }
+    ]
+  }
+}

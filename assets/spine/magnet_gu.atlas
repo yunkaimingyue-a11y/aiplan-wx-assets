@@ -1,0 +1,22 @@
+magnet_gu.png
+size: 562,783
+format: RGBA8888
+filter: Linear,Linear
+pma: false
+repeat: none
+yz
+  bounds: 230, 377, 174, 90
+  offsets: 0, 0, 174, 90
+  index: -1
+head
+  bounds: 0, 0, 332, 373
+  offsets: 0, 0, 332, 373
+  index: -1
+footL
+  bounds: 0, 566, 182, 217
+  offsets: 0, 0, 182, 217
+  index: -1
+footR
+  bounds: 377, 0, 185, 226
+  offsets: 0, 0, 185, 226
+  index: -1

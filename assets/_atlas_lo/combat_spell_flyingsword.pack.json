@@ -1,0 +1,18 @@
+{
+  "combat_spell_flyingsword": {
+    "files": [
+      {
+        "type": "atlas",
+        "key": "vfx_master_2",
+        "textureURL": "assets/vfx/_master/vfx_master_2.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_2.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_15",
+        "textureURL": "assets/vfx/_master/vfx_master_15.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_15.json"
+      }
+    ]
+  }
+}

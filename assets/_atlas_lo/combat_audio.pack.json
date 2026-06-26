@@ -1,0 +1,911 @@
+{
+  "combat_audio": {
+    "files": [
+      {
+        "type": "audio",
+        "key": "sfx_xumi_collapse",
+        "url": "assets/audio/sfx_xumi_collapse.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_lishi_aftershock",
+        "url": "assets/audio/sfx_lishi_aftershock.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_xuanbing_shatter_burst",
+        "url": "assets/audio/sfx_xuanbing_shatter_burst.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_xueshi_bloodsea",
+        "url": "assets/audio/sfx_xueshi_bloodsea.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_feiguang_afterimage",
+        "url": "assets/audio/sfx_feiguang_afterimage.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_huashen_exit",
+        "url": "assets/audio/sfx_huashen_exit.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_guyue_moonrain",
+        "url": "assets/audio/sfx_guyue_moonrain.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_miaoshou_steal",
+        "url": "assets/audio/sfx_miaoshou_steal.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_tuntian_blackhole",
+        "url": "assets/audio/sfx_tuntian_blackhole.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_ranwen_blight",
+        "url": "assets/audio/sfx_ranwen_blight.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fenghuang_reborn",
+        "url": "assets/audio/sfx_fenghuang_reborn.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_yuanqi_cocoon",
+        "url": "assets/audio/sfx_yuanqi_cocoon.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_qingmu_root",
+        "url": "assets/audio/sfx_qingmu_root.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_xingyuan_crater",
+        "url": "assets/audio/sfx_xingyuan_crater.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fentian_spread",
+        "url": "assets/audio/sfx_fentian_spread.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_guibing_volley",
+        "url": "assets/audio/sfx_guibing_volley.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_zilei_skybolt",
+        "url": "assets/audio/sfx_zilei_skybolt.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_guwang_king",
+        "url": "assets/audio/sfx_guwang_king.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_gouhun_reel",
+        "url": "assets/audio/sfx_gouhun_reel.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_hunxiu_swarm",
+        "url": "assets/audio/sfx_hunxiu_swarm.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_mengjing_charm",
+        "url": "assets/audio/sfx_mengjing_charm.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_liuguang_launch",
+        "url": "assets/audio/sfx_liuguang_launch.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_lingshi_collect_0",
+        "url": "assets/audio/sfx_lingshi_collect_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_lingshi_collect_1",
+        "url": "assets/audio/sfx_lingshi_collect_1.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fengjuan_gale_0",
+        "url": "assets/audio/sfx_fengjuan_gale_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_golden_bell_cast_0",
+        "url": "assets/audio/sfx_golden_bell_cast_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_golden_bell_finale_telegraph_0",
+        "url": "assets/audio/sfx_golden_bell_finale_telegraph_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_sigu_growl_0",
+        "url": "assets/audio/sfx_sigu_growl_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_yinxing_impact_0",
+        "url": "assets/audio/sfx_yinxing_impact_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_yinxing_meteor_fall_0",
+        "url": "assets/audio/sfx_yinxing_meteor_fall_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fengjuan_evolution_ring_0",
+        "url": "assets/audio/sfx_fengjuan_evolution_ring_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_gulei_launch_0",
+        "url": "assets/audio/sfx_gulei_launch_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_gulei_blast_0",
+        "url": "assets/audio/sfx_gulei_blast_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_sigu_feed_0",
+        "url": "assets/audio/sfx_sigu_feed_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_sigu_burp_0",
+        "url": "assets/audio/sfx_sigu_burp_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_feijian_summon_0",
+        "url": "assets/audio/sfx_feijian_summon_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_tanzhu_summon_0",
+        "url": "assets/audio/sfx_tanzhu_summon_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_tanzhu_bounce_0",
+        "url": "assets/audio/sfx_tanzhu_bounce_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_tanzhu_burst_0",
+        "url": "assets/audio/sfx_tanzhu_burst_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_jin_qi_full",
+        "url": "assets/audio/sfx_jin_qi_full.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_mu_qi_full",
+        "url": "assets/audio/sfx_mu_qi_full.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_shui_qi_full",
+        "url": "assets/audio/sfx_shui_qi_full.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_huo_qi_full",
+        "url": "assets/audio/sfx_huo_qi_full.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_tu_qi_full",
+        "url": "assets/audio/sfx_tu_qi_full.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_five_qi_full",
+        "url": "assets/audio/sfx_five_qi_full.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_special_enemy_warn",
+        "url": "assets/audio/sfx_special_enemy_warn.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_special_enemy_hit",
+        "url": "assets/audio/sfx_special_enemy_hit.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_needle_0",
+        "url": "assets/audio/sfx_fire_needle_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_needle_1",
+        "url": "assets/audio/sfx_fire_needle_1.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_needle_2",
+        "url": "assets/audio/sfx_fire_needle_2.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_hit_mob_0",
+        "url": "assets/audio/sfx_hit_mob_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_hit_mob_1",
+        "url": "assets/audio/sfx_hit_mob_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_hit_mob_2",
+        "url": "assets/audio/sfx_hit_mob_2.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_hit_elite_0",
+        "url": "assets/audio/sfx_hit_elite_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_hit_elite_1",
+        "url": "assets/audio/sfx_hit_elite_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_hit_elite_2",
+        "url": "assets/audio/sfx_hit_elite_2.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_hit_boss_0",
+        "url": "assets/audio/sfx_hit_boss_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_hit_boss_1",
+        "url": "assets/audio/sfx_hit_boss_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_kill_0",
+        "url": "assets/audio/sfx_kill_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_kill_1",
+        "url": "assets/audio/sfx_kill_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_hit_crit_layer_0",
+        "url": "assets/audio/sfx_hit_crit_layer_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_hit_crit_layer_1",
+        "url": "assets/audio/sfx_hit_crit_layer_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_hit_thump_low_0",
+        "url": "assets/audio/sfx_hit_thump_low_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_hit_thump_low_1",
+        "url": "assets/audio/sfx_hit_thump_low_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_pickup_0",
+        "url": "assets/audio/sfx_pickup_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_pickup_1",
+        "url": "assets/audio/sfx_pickup_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_pickup_heal_small_0",
+        "url": "assets/audio/sfx_pickup_heal_small_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_pickup_heal_big_0",
+        "url": "assets/audio/sfx_pickup_heal_big_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_magnet_wash_0",
+        "url": "assets/audio/sfx_magnet_wash_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_levelup_0",
+        "url": "assets/audio/sfx_levelup_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_boss_roar_0",
+        "url": "assets/audio/sfx_boss_roar_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_boss_phase_roar_0",
+        "url": "assets/audio/sfx_boss_phase_roar_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_boss_phase_roar_1",
+        "url": "assets/audio/sfx_boss_phase_roar_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_boss_desperation_roar_0",
+        "url": "assets/audio/sfx_boss_desperation_roar_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_boss_desperation_roar_1",
+        "url": "assets/audio/sfx_boss_desperation_roar_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_boss_prelude_0",
+        "url": "assets/audio/sfx_boss_prelude_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_elite_prelude_0",
+        "url": "assets/audio/sfx_elite_prelude_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_footstep_0",
+        "url": "assets/audio/sfx_footstep_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_footstep_1",
+        "url": "assets/audio/sfx_footstep_1.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_footstep_2",
+        "url": "assets/audio/sfx_footstep_2.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_footstep_3",
+        "url": "assets/audio/sfx_footstep_3.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_earthquake_windup",
+        "url": "assets/audio/sfx_earthquake_windup.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_earthquake_impact",
+        "url": "assets/audio/sfx_earthquake_impact.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_ult_yuanqi",
+        "url": "assets/audio/sfx_ult_yuanqi.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_yuanqi_ignite",
+        "url": "assets/audio/sfx_yuanqi_ignite.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_xueshi_blood_wrath",
+        "url": "assets/audio/sfx_xueshi_blood_wrath.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_hunxiu_cascade",
+        "url": "assets/audio/sfx_hunxiu_cascade.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_ult_xueshi",
+        "url": "assets/audio/sfx_ult_xueshi.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_ult_guwang",
+        "url": "assets/audio/sfx_ult_guwang.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_ult_fentian",
+        "url": "assets/audio/sfx_ult_fentian.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_ult_hunxiu",
+        "url": "assets/audio/sfx_ult_hunxiu.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_giveup",
+        "url": "assets/audio/sfx_giveup.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_stress_buildup",
+        "url": "assets/audio/sfx_stress_buildup.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_stress_peak",
+        "url": "assets/audio/sfx_stress_peak.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_stress_relief",
+        "url": "assets/audio/sfx_stress_relief.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_ult_ready_0",
+        "url": "assets/audio/sfx_ult_ready_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_ult_ready_1",
+        "url": "assets/audio/sfx_ult_ready_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_card_reveal_0",
+        "url": "assets/audio/sfx_card_reveal_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_card_reveal_1",
+        "url": "assets/audio/sfx_card_reveal_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_card_reveal_2",
+        "url": "assets/audio/sfx_card_reveal_2.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_card_pick_0",
+        "url": "assets/audio/sfx_card_pick_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_card_pick_1",
+        "url": "assets/audio/sfx_card_pick_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_card_pick_2",
+        "url": "assets/audio/sfx_card_pick_2.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_card_apply_0",
+        "url": "assets/audio/sfx_card_apply_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_card_apply_1",
+        "url": "assets/audio/sfx_card_apply_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_card_apply_2",
+        "url": "assets/audio/sfx_card_apply_2.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_chest_open_0",
+        "url": "assets/audio/sfx_chest_open_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_chest_coins_0",
+        "url": "assets/audio/sfx_chest_coins_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_chest_coins_1",
+        "url": "assets/audio/sfx_chest_coins_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_transient_0",
+        "url": "assets/audio/sfx_fire_transient.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_layer_0",
+        "url": "assets/audio/sfx_fire_layer_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_layer_1",
+        "url": "assets/audio/sfx_fire_layer_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_layer_2",
+        "url": "assets/audio/sfx_fire_layer_2.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_xumi_exile",
+        "url": "assets/audio/sfx_xumi_exile.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_huashen_transform",
+        "url": "assets/audio/sfx_huashen_transform.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_phoenix_revive",
+        "url": "assets/audio/sfx_phoenix_revive.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_impact_moon_0",
+        "url": "assets/audio/sfx_impact_moon_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_kill_moon_0",
+        "url": "assets/audio/sfx_kill_moon_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_impact_earth_0",
+        "url": "assets/audio/sfx_impact_earth_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_kill_earth_0",
+        "url": "assets/audio/sfx_kill_earth_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_impact_dream_0",
+        "url": "assets/audio/sfx_impact_dream_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_kill_dream_0",
+        "url": "assets/audio/sfx_kill_dream_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_fire_0",
+        "url": "assets/audio/sfx_fire_fire_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_thunder_0",
+        "url": "assets/audio/sfx_fire_thunder_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_ice_0",
+        "url": "assets/audio/sfx_fire_ice_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_poison_0",
+        "url": "assets/audio/sfx_fire_poison_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_soul_0",
+        "url": "assets/audio/sfx_fire_soul_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_metal_0",
+        "url": "assets/audio/sfx_fire_metal_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_moon_0",
+        "url": "assets/audio/sfx_fire_moon_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_fire_1",
+        "url": "assets/audio/sfx_fire_fire_1.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_thunder_1",
+        "url": "assets/audio/sfx_fire_thunder_1.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_ice_1",
+        "url": "assets/audio/sfx_fire_ice_1.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_poison_1",
+        "url": "assets/audio/sfx_fire_poison_1.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_soul_1",
+        "url": "assets/audio/sfx_fire_soul_1.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_metal_1",
+        "url": "assets/audio/sfx_fire_metal_1.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_moon_1",
+        "url": "assets/audio/sfx_fire_moon_1.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_void_0",
+        "url": "assets/audio/sfx_fire_void_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_blood_0",
+        "url": "assets/audio/sfx_fire_blood_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_fire_claw_0",
+        "url": "assets/audio/sfx_fire_claw_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_impact_thunder_0",
+        "url": "assets/audio/sfx_impact_thunder_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_impact_thunder_1",
+        "url": "assets/audio/sfx_impact_thunder_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_thunder_strike_0",
+        "url": "assets/audio/sfx_thunder_strike_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_thunder_strike_1",
+        "url": "assets/audio/sfx_thunder_strike_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_impact_fire_0",
+        "url": "assets/audio/sfx_impact_fire_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_impact_fire_1",
+        "url": "assets/audio/sfx_impact_fire_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_impact_ice_0",
+        "url": "assets/audio/sfx_impact_ice_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_impact_wind_0",
+        "url": "assets/audio/sfx_impact_wind_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_impact_ice_1",
+        "url": "assets/audio/sfx_impact_ice_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_impact_poison_0",
+        "url": "assets/audio/sfx_impact_poison_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_impact_poison_1",
+        "url": "assets/audio/sfx_impact_poison_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_impact_soul_0",
+        "url": "assets/audio/sfx_impact_soul_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_impact_soul_1",
+        "url": "assets/audio/sfx_impact_soul_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_impact_silk_0",
+        "url": "assets/audio/sfx_impact_silk_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_impact_blood_0",
+        "url": "assets/audio/sfx_impact_blood_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_impact_blood_1",
+        "url": "assets/audio/sfx_impact_blood_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_charge_silk_0",
+        "url": "assets/audio/sfx_charge_silk_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_charge_fire_0",
+        "url": "assets/audio/sfx_charge_fire_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_charge_blood_0",
+        "url": "assets/audio/sfx_charge_blood_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_charge_poison_0",
+        "url": "assets/audio/sfx_charge_poison_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_charge_soul_0",
+        "url": "assets/audio/sfx_charge_soul_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_kill_silk_0",
+        "url": "assets/audio/sfx_kill_silk_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_kill_fire_0",
+        "url": "assets/audio/sfx_kill_fire_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_kill_blood_0",
+        "url": "assets/audio/sfx_kill_blood_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_kill_poison_0",
+        "url": "assets/audio/sfx_kill_poison_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_kill_soul_0",
+        "url": "assets/audio/sfx_kill_soul_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_lifesteal_absorb_0",
+        "url": "assets/audio/sfx_lifesteal_absorb_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_kill_thunder_0",
+        "url": "assets/audio/sfx_kill_thunder_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_kill_ice_0",
+        "url": "assets/audio/sfx_kill_ice_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_impact_metal_0",
+        "url": "assets/audio/sfx_impact_metal_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_impact_metal_1",
+        "url": "assets/audio/sfx_impact_metal_1.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_impact_claw_0",
+        "url": "assets/audio/sfx_impact_claw_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_impact_void_0",
+        "url": "assets/audio/sfx_impact_void_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_mengjing_charm_proc",
+        "url": "assets/audio/sfx_mengjing_charm_proc.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_kill_metal_0",
+        "url": "assets/audio/sfx_kill_metal_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_kill_wind_0",
+        "url": "assets/audio/sfx_kill_wind_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_kill_void_0",
+        "url": "assets/audio/sfx_kill_void_0.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_spell_charge_0",
+        "url": "assets/audio/sfx_spell_charge_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_spell_charge_1",
+        "url": "assets/audio/sfx_spell_charge_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_boss_metal_0",
+        "url": "assets/audio/sfx_boss_metal_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_chord_source_0",
+        "url": "assets/audio/sfx_chord_source.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_boss_subbass_0",
+        "url": "assets/audio/sfx_boss_subbass_0.ogg"
+      }
+    ]
+  }
+}

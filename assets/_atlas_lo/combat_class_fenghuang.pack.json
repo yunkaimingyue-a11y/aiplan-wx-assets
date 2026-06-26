@@ -1,0 +1,34 @@
+{
+  "combat_class_fenghuang": {
+    "files": [
+      {
+        "type": "atlas",
+        "key": "gu_creature_fenghuang",
+        "textureURL": "assets/gu/gu_creature_fenghuang.webp",
+        "atlasURL": "assets/gu/gu_creature_fenghuang.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_fenghuang_0",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_fenghuang_0.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_fenghuang_0.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_fenghuang_1",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_fenghuang_1.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_fenghuang_1.json"
+      },
+      {
+        "type": "image",
+        "key": "opgu_fenghuang_creator",
+        "url": "assets/_atlas_lo/combat_class_fenghuang/opgu_fenghuang_creator.webp"
+      },
+      {
+        "type": "image",
+        "key": "vfx_fenghuang_residue_decal",
+        "url": "assets/_atlas_lo/combat_class_fenghuang/vfx_fenghuang_residue_decal.webp"
+      }
+    ]
+  }
+}

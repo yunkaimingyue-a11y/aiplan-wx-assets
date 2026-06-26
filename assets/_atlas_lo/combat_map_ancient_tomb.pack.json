@@ -1,0 +1,41 @@
+{
+  "combat_map_ancient_tomb": {
+    "files": [
+      {
+        "type": "image",
+        "key": "tile_dark_stone",
+        "url": "assets/maps/tile_dark_stone.webp"
+      },
+      {
+        "type": "image",
+        "key": "tile_gu_nest",
+        "url": "assets/maps/tile_gu_nest.webp"
+      },
+      {
+        "type": "image",
+        "key": "boundary_stele",
+        "url": "assets/_atlas_lo/combat_map_ancient_tomb/boundary_stele.webp"
+      },
+      {
+        "type": "image",
+        "key": "boundary_dead_tree",
+        "url": "assets/_atlas_lo/combat_map_ancient_tomb/boundary_dead_tree.webp"
+      },
+      {
+        "type": "image",
+        "key": "boundary_beast_bones",
+        "url": "assets/_atlas_lo/combat_map_ancient_tomb/boundary_beast_bones.webp"
+      },
+      {
+        "type": "json",
+        "key": "sprite-manifest-ancient_tomb",
+        "url": "assets/sprites/ancient_tomb.json"
+      },
+      {
+        "type": "image",
+        "key": "ancient_tomb__p0",
+        "url": "assets/sprites/ancient_tomb__p0.webp"
+      }
+    ]
+  }
+}

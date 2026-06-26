@@ -1,0 +1,12 @@
+[
+  {
+    "type": "spineJson",
+    "key": "solo_hunter-data",
+    "url": "assets/spine/solo_hunter.json"
+  },
+  {
+    "type": "spineAtlas",
+    "key": "solo_hunter-atlas",
+    "url": "assets/spine/solo_hunter.atlas"
+  }
+]

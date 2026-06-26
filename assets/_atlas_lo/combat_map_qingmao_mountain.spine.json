@@ -1,0 +1,12 @@
+[
+  {
+    "type": "spineJson",
+    "key": "wolf_king-data",
+    "url": "assets/spine/wolf_king.json"
+  },
+  {
+    "type": "spineAtlas",
+    "key": "wolf_king-atlas",
+    "url": "assets/spine/wolf_king.atlas"
+  }
+]

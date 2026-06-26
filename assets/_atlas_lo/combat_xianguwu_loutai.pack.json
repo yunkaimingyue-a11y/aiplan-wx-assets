@@ -1,0 +1,46 @@
+{
+  "combat_xianguwu_loutai": {
+    "files": [
+      {
+        "type": "image",
+        "key": "xianguwu_loutai_pavilion",
+        "url": "assets/_atlas_lo/combat_xianguwu_loutai/xianguwu_loutai_pavilion.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_loutai_maelstrom",
+        "url": "assets/_atlas_lo/combat_xianguwu_loutai/xianguwu_loutai_maelstrom.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_loutai_moon",
+        "url": "assets/_atlas_lo/combat_xianguwu_loutai/xianguwu_loutai_moon.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_loutai_water",
+        "url": "assets/_atlas_lo/combat_xianguwu_loutai/xianguwu_loutai_water.webp"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_loutai_summon",
+        "url": "assets/audio/xianguwu/sfx_loutai_summon.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_loutai_flood",
+        "url": "assets/audio/xianguwu/sfx_loutai_flood.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_loutai_windfall",
+        "url": "assets/audio/xianguwu/sfx_loutai_windfall.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_loutai_wave",
+        "url": "assets/audio/xianguwu/sfx_loutai_wave.ogg"
+      }
+    ]
+  }
+}

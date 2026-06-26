@@ -1,0 +1,15 @@
+{
+  "combat_tianji_premium": {
+    "files": [
+      {
+        "type": "spritesheet",
+        "key": "vfx_bagua_jackpot_burst_sheet",
+        "url": "assets/vfx/bagua_jackpot_burst.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      }
+    ]
+  }
+}

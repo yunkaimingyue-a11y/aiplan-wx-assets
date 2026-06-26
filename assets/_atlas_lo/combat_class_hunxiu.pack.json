@@ -1,0 +1,47 @@
+{
+  "combat_class_hunxiu": {
+    "files": [
+      {
+        "type": "spritesheet",
+        "key": "vfx_hunxiu_phantom_cascade_sheet",
+        "url": "assets/vfx/hunxiu_phantom_cascade.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_hunxiu_thousand_moth_burst_sheet",
+        "url": "assets/vfx/hunxiu_thousand_moth_burst.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_hunxiu_0",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_hunxiu_0.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_hunxiu_0.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_hunxiu_1",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_hunxiu_1.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_hunxiu_1.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_hunxiu_2",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_hunxiu_2.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_hunxiu_2.json"
+      },
+      {
+        "type": "image",
+        "key": "vfx_noohun_residue_decal",
+        "url": "assets/_atlas_lo/combat_class_hunxiu/vfx_noohun_residue_decal.webp"
+      }
+    ]
+  }
+}

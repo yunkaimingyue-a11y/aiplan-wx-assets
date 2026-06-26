@@ -1,0 +1,61 @@
+{
+  "combat_map_bone_forest": {
+    "files": [
+      {
+        "type": "image",
+        "key": "tile_bone_litter",
+        "url": "assets/maps/tile_bone_litter.webp"
+      },
+      {
+        "type": "image",
+        "key": "boundary_bone_arch",
+        "url": "assets/_atlas_lo/combat_map_bone_forest/boundary_bone_arch.webp"
+      },
+      {
+        "type": "image",
+        "key": "boundary_bone_tree",
+        "url": "assets/_atlas_lo/combat_map_bone_forest/boundary_bone_tree.webp"
+      },
+      {
+        "type": "image",
+        "key": "boundary_ribcage_dome",
+        "url": "assets/_atlas_lo/combat_map_bone_forest/boundary_ribcage_dome.webp"
+      },
+      {
+        "type": "json",
+        "key": "sprite-manifest-bone_forest",
+        "url": "assets/sprites/bone_forest.json"
+      },
+      {
+        "type": "image",
+        "key": "bone_forest__p0",
+        "url": "assets/sprites/bone_forest__p0.webp"
+      },
+      {
+        "type": "image",
+        "key": "bone_forest__p1",
+        "url": "assets/sprites/bone_forest__p1.webp"
+      },
+      {
+        "type": "image",
+        "key": "bone_forest__p2",
+        "url": "assets/sprites/bone_forest__p2.webp"
+      },
+      {
+        "type": "image",
+        "key": "bone_forest__p3",
+        "url": "assets/sprites/bone_forest__p3.webp"
+      },
+      {
+        "type": "image",
+        "key": "bone_forest__p4",
+        "url": "assets/sprites/bone_forest__p4.webp"
+      },
+      {
+        "type": "image",
+        "key": "bone_forest__p5",
+        "url": "assets/sprites/bone_forest__p5.webp"
+      }
+    ]
+  }
+}

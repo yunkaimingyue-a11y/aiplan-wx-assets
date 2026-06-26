@@ -1,0 +1,50 @@
+{
+  "combat_op_gouhun": {
+    "files": [
+      {
+        "type": "atlas",
+        "key": "gu_creature_op_gouhun",
+        "textureURL": "assets/gu/gu_creature_op_gouhun.webp",
+        "atlasURL": "assets/gu/gu_creature_op_gouhun.json"
+      },
+      {
+        "type": "image",
+        "key": "chain_segment",
+        "url": "assets/_atlas_lo/combat_op_gouhun/chain_segment.webp"
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_gouhun_soul_harvest_sheet",
+        "url": "assets/op_gouhun/gouhun_signature_soul_harvest.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "image",
+        "key": "gouhun_residue_drag_scratch",
+        "url": "assets/_atlas_lo/combat_op_gouhun/gouhun_residue_drag_scratch.webp"
+      },
+      {
+        "type": "image",
+        "key": "opgu_gouhun_creator",
+        "url": "assets/_atlas_lo/combat_op_gouhun/opgu_gouhun_creator.webp"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_gouhun_chain_0",
+        "url": "assets/op_gouhun/sfx_gouhun_chain_0.ogg"
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_muzzle_blood_sheet",
+        "url": "assets/vfx/muzzle_blood.webp",
+        "frameConfig": {
+          "frameWidth": 144,
+          "frameHeight": 144
+        }
+      }
+    ]
+  }
+}

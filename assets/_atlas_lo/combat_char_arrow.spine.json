@@ -1,0 +1,12 @@
+[
+  {
+    "type": "spineJson",
+    "key": "snow_archer-data",
+    "url": "assets/spine/snow_archer.json"
+  },
+  {
+    "type": "spineAtlas",
+    "key": "snow_archer-atlas",
+    "url": "assets/spine/snow_archer.atlas"
+  }
+]

@@ -1,0 +1,131 @@
+{
+  "combat_class_cards": {
+    "files": [
+      {
+        "type": "image",
+        "key": "card_icon_yuanqi_silkstorm",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_yuanqi_silkstorm.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_yuanqi_silkrebirth",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_yuanqi_silkrebirth.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_fentian_emberlord",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_fentian_emberlord.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_fentian_supernova",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_fentian_supernova.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_xueshi_bloodtide",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_xueshi_bloodtide.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_xueshi_bloodking",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_xueshi_bloodking.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_guwang_armylegion",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_guwang_armylegion.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_guwang_swarmlord",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_guwang_swarmlord.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_hunxiu_soulflame",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_hunxiu_soulflame.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_hunxiu_soulmaster",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_hunxiu_soulmaster.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_yuanqi_silkflow",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_yuanqi_silkflow.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_yuanqi_silkpull",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_yuanqi_silkpull.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_yuanqi_critweave",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_yuanqi_critweave.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_fentian_emberheart",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_fentian_emberheart.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_fentian_emberstep",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_fentian_emberstep.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_fentian_fireattack",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_fentian_fireattack.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_xueshi_bloodfeast",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_xueshi_bloodfeast.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_xueshi_ironhide",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_xueshi_ironhide.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_xueshi_swiftblood",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_xueshi_swiftblood.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_guwang_swiftleg",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_guwang_swiftleg.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_guwang_swarmstrike",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_guwang_swarmstrike.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_guwang_ironshell",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_guwang_ironshell.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_hunxiu_soulpierce",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_hunxiu_soulpierce.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_hunxiu_soulhunt",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_hunxiu_soulhunt.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_hunxiu_soulward",
+        "url": "assets/_atlas_lo/combat_class_cards/card_icon_hunxiu_soulward.webp"
+      }
+    ]
+  }
+}

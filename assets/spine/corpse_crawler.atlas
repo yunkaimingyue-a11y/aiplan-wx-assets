@@ -1,0 +1,34 @@
+corpse_crawler.png
+size: 664,678
+format: RGBA8888
+filter: Linear,Linear
+pma: false
+repeat: none
+yz
+  bounds: 490, 518, 174, 90
+  offsets: 0, 0, 174, 90
+  index: -1
+body
+  bounds: 0, 354, 200, 280
+  offsets: 0, 0, 200, 280
+  index: -1
+New_handL
+  bounds: 354, 204, 200, 120
+  offsets: 0, 0, 200, 120
+  index: -1
+footL
+  bounds: 518, 328, 110, 158
+  offsets: 0, 0, 110, 158
+  index: -1
+head
+  bounds: 0, 0, 350, 280
+  offsets: 0, 0, 350, 280
+  index: -1
+footR
+  bounds: 328, 354, 110, 160
+  offsets: 0, 0, 110, 160
+  index: -1
+New_handR
+  bounds: 204, 558, 200, 120
+  offsets: 0, 0, 200, 120
+  index: -1

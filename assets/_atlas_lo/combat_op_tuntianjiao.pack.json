@@ -1,0 +1,55 @@
+{
+  "combat_op_tuntianjiao": {
+    "files": [
+      {
+        "type": "atlas",
+        "key": "gu_creature_op_tuntianjiao",
+        "textureURL": "assets/gu/gu_creature_op_tuntianjiao.webp",
+        "atlasURL": "assets/gu/gu_creature_op_tuntianjiao.json"
+      },
+      {
+        "type": "image",
+        "key": "collapse_orb",
+        "url": "assets/_atlas_lo/combat_op_tuntianjiao/collapse_orb.webp"
+      },
+      {
+        "type": "image",
+        "key": "gravity_field",
+        "url": "assets/_atlas_lo/combat_op_tuntianjiao/gravity_field.webp"
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_tuntian_signature_implode_sheet",
+        "url": "assets/op_tuntianjiao/tuntian_signature_implode.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_tuntian_cast_tell_sheet",
+        "url": "assets/op_tuntianjiao/tuntian_cast_tell.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "image",
+        "key": "vfx_tuntian_residue_crater",
+        "url": "assets/_atlas_lo/combat_op_tuntianjiao/vfx_tuntian_residue_crater.webp"
+      },
+      {
+        "type": "image",
+        "key": "opgu_tuntianjiao_creator",
+        "url": "assets/_atlas_lo/combat_op_tuntianjiao/opgu_tuntianjiao_creator.webp"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_tuntianjiao_implode",
+        "url": "assets/op_tuntianjiao/sfx_tuntianjiao_implode.ogg"
+      }
+    ]
+  }
+}

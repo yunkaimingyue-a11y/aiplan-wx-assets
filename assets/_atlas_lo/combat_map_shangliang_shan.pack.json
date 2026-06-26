@@ -1,0 +1,46 @@
+{
+  "combat_map_shangliang_shan": {
+    "files": [
+      {
+        "type": "image",
+        "key": "tile_shangliang_market",
+        "url": "assets/maps/tile_shangliang_market.webp"
+      },
+      {
+        "type": "image",
+        "key": "tile_shangliang_planks",
+        "url": "assets/_atlas_lo/combat_map_shangliang_shan/tile_shangliang_planks.webp"
+      },
+      {
+        "type": "image",
+        "key": "tile_shangliang_road",
+        "url": "assets/_atlas_lo/combat_map_shangliang_shan/tile_shangliang_road.webp"
+      },
+      {
+        "type": "json",
+        "key": "sprite-manifest-shangliang_shan",
+        "url": "assets/sprites/shangliang_shan.json"
+      },
+      {
+        "type": "image",
+        "key": "shangliang_shan__p0",
+        "url": "assets/sprites/shangliang_shan__p0.webp"
+      },
+      {
+        "type": "image",
+        "key": "boundary_shangliang_cart",
+        "url": "assets/_atlas_lo/combat_map_shangliang_shan/boundary_shangliang_cart.webp"
+      },
+      {
+        "type": "image",
+        "key": "boundary_shangliang_banner",
+        "url": "assets/_atlas_lo/combat_map_shangliang_shan/boundary_shangliang_banner.webp"
+      },
+      {
+        "type": "image",
+        "key": "boundary_shangliang_lantern_string",
+        "url": "assets/_atlas_lo/combat_map_shangliang_shan/boundary_shangliang_lantern_string.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "combat_op_zhishui": {
+    "files": [
+      {
+        "type": "image",
+        "key": "silence_field",
+        "url": "assets/_atlas_lo/combat_op_zhishui/silence_field.webp"
+      },
+      {
+        "type": "spritesheet",
+        "key": "baiye_burst_sheet",
+        "url": "assets/op_zhishui/baiye_burst_sheet.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "audio",
+        "key": "sfx_zhishui_silence",
+        "url": "assets/op_zhishui/sfx_zhishui_silence.ogg"
+      }
+    ]
+  }
+}

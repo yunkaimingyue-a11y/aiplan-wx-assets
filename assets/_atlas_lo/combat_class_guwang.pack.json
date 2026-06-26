@@ -1,0 +1,35 @@
+{
+  "combat_class_guwang": {
+    "files": [
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_guwang_0",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_guwang_0.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_guwang_0.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_guwang_1",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_guwang_1.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_guwang_1.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_guwang_2",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_guwang_2.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_guwang_2.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_guwang_3",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_guwang_3.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_guwang_3.json"
+      },
+      {
+        "type": "image",
+        "key": "vfx_centipede_residue_decal",
+        "url": "assets/_atlas_lo/combat_class_guwang/vfx_centipede_residue_decal.webp"
+      }
+    ]
+  }
+}

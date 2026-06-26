@@ -1,0 +1,11 @@
+{
+  "boot": {
+    "files": [
+      {
+        "type": "image",
+        "key": "loading_bg",
+        "url": "assets/_atlas_lo/boot/loading_bg.webp"
+      }
+    ]
+  }
+}

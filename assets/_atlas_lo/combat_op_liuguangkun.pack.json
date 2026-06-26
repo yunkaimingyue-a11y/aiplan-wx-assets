@@ -1,0 +1,59 @@
+{
+  "combat_op_liuguangkun": {
+    "files": [
+      {
+        "type": "atlas",
+        "key": "gu_creature_op_liuguangkun",
+        "textureURL": "assets/gu/gu_creature_op_liuguangkun.webp",
+        "atlasURL": "assets/gu/gu_creature_op_liuguangkun.json"
+      },
+      {
+        "type": "image",
+        "key": "kun_pearl",
+        "url": "assets/_atlas_lo/combat_op_liuguangkun/kun_pearl.webp"
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_liuguang_signature_return_crit_sheet",
+        "url": "assets/op_liuguangkun/liuguang_signature_return_crit.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_liuguang_cast_launch_sheet",
+        "url": "assets/op_liuguangkun/liuguang_cast_launch.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_liuguang_impact_sheet",
+        "url": "assets/op_liuguangkun/liuguang_impact.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "image",
+        "key": "opgu_liuguang_creator",
+        "url": "assets/_atlas_lo/combat_op_liuguangkun/opgu_liuguang_creator.webp"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_liuguang_pearl",
+        "url": "assets/op_liuguangkun/sfx_liuguang_pearl.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_liuguang_baichuan",
+        "url": "assets/audio/sfx_liuguang_baichuan.m4a"
+      }
+    ]
+  }
+}

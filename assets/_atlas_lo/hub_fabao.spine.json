@@ -1,0 +1,12 @@
+[
+  {
+    "type": "spineJson",
+    "key": "hero_hub-data",
+    "url": "assets/spine/hero_hub.json"
+  },
+  {
+    "type": "spineAtlas",
+    "key": "hero_hub-atlas",
+    "url": "assets/spine/hero_hub.atlas"
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "hub_tianshi_wenxin": {
+    "files": [
+      {
+        "type": "image",
+        "key": "tianshi_wenxin_panel_bg",
+        "url": "assets/_atlas_lo/hub_tianshi_wenxin/tianshi_wenxin_panel_bg.webp"
+      },
+      {
+        "type": "image",
+        "key": "tianshi_master_portrait",
+        "url": "assets/_atlas_lo/hub_tianshi_wenxin/tianshi_master_portrait.webp"
+      },
+      {
+        "type": "image",
+        "key": "tianshi_master_hand",
+        "url": "assets/_atlas_lo/hub_tianshi_wenxin/tianshi_master_hand.webp"
+      },
+      {
+        "type": "image",
+        "key": "tianshi_tablet_intact",
+        "url": "assets/_atlas_lo/hub_tianshi_wenxin/tianshi_tablet_intact.webp"
+      },
+      {
+        "type": "image",
+        "key": "tianshi_tablet_shatter",
+        "url": "assets/_atlas_lo/hub_tianshi_wenxin/tianshi_tablet_shatter.webp"
+      },
+      {
+        "type": "image",
+        "key": "hub_icon_lingshi",
+        "url": "assets/_atlas_lo/hub_tianshi_wenxin/hub_icon_lingshi.webp"
+      }
+    ]
+  }
+}

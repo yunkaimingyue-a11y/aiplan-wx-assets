@@ -1,0 +1,51 @@
+{
+  "result": {
+    "files": [
+      {
+        "type": "image",
+        "key": "result_reward_gubox_closed",
+        "url": "assets/_atlas_lo/result/result_reward_gubox_closed.webp"
+      },
+      {
+        "type": "image",
+        "key": "result_reward_gubox_open",
+        "url": "assets/_atlas_lo/result/result_reward_gubox_open.webp"
+      },
+      {
+        "type": "image",
+        "key": "result_icon_cultivation",
+        "url": "assets/_atlas_lo/result/result_icon_cultivation.webp"
+      },
+      {
+        "type": "image",
+        "key": "result_icon_lingshi",
+        "url": "assets/_atlas_lo/result/result_icon_lingshi.webp"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_victory",
+        "url": "assets/audio/sfx_victory.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_defeat",
+        "url": "assets/audio/sfx_defeat.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_coin_pour",
+        "url": "assets/audio/sfx_coin_pour.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_postmortem_chime",
+        "url": "assets/audio/sfx_postmortem_chime.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_cultivation_fill",
+        "url": "assets/audio/sfx_cultivation_fill.ogg"
+      }
+    ]
+  }
+}

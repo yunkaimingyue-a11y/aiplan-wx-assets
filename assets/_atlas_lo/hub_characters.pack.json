@@ -1,0 +1,11 @@
+{
+  "hub_characters": {
+    "files": [
+      {
+        "type": "image",
+        "key": "char_bow_snow",
+        "url": "assets/_atlas_lo/hub_characters/char_bow_snow.webp"
+      }
+    ]
+  }
+}

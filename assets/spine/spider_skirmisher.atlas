@@ -1,0 +1,26 @@
+spider_skirmisher.png
+size: 813,1111
+format: RGBA8888
+filter: Linear,Linear
+pma: false
+repeat: none
+yz
+  bounds: 628, 352, 174, 90
+  offsets: 0, 0, 174, 90
+  index: -1
+body
+  bounds: 438, 0, 375, 348
+  offsets: 0, 0, 375, 348
+  index: -1
+foot2
+  bounds: 352, 438, 222, 186
+  offsets: 0, 0, 222, 186
+  index: -1
+foot1
+  bounds: 0, 817, 184, 294
+  offsets: 0, 0, 184, 294
+  index: -1
+head
+  bounds: 0, 0, 401, 434
+  offsets: 0, 0, 401, 434
+  index: -1

@@ -1,0 +1,35 @@
+{
+  "combat_op_qinglian": {
+    "files": [
+      {
+        "type": "image",
+        "key": "lotus_pond",
+        "url": "assets/_atlas_lo/combat_op_qinglian/lotus_pond.webp"
+      },
+      {
+        "type": "image",
+        "key": "lotus_bullet",
+        "url": "assets/_atlas_lo/combat_op_qinglian/lotus_bullet.webp"
+      },
+      {
+        "type": "image",
+        "key": "qinglian_buff_aura",
+        "url": "assets/_atlas_lo/combat_op_qinglian/qinglian_buff_aura.webp"
+      },
+      {
+        "type": "spritesheet",
+        "key": "lotus_bloom_sheet",
+        "url": "assets/op_qinglian/lotus_bloom_sheet.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "audio",
+        "key": "sfx_qinglian_bloom",
+        "url": "assets/op_qinglian/sfx_qinglian_bloom.ogg"
+      }
+    ]
+  }
+}

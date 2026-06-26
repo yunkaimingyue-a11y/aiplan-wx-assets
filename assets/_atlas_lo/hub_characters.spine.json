@@ -1,0 +1,22 @@
+[
+  {
+    "type": "spineJson",
+    "key": "sword_immortal_hub-data",
+    "url": "assets/spine/sword_immortal_hub.json"
+  },
+  {
+    "type": "spineAtlas",
+    "key": "sword_immortal_hub-atlas",
+    "url": "assets/spine/sword_immortal_hub.atlas"
+  },
+  {
+    "type": "spineJson",
+    "key": "snow_archer_hub-data",
+    "url": "assets/spine/snow_archer_hub.json"
+  },
+  {
+    "type": "spineAtlas",
+    "key": "snow_archer_hub-atlas",
+    "url": "assets/spine/snow_archer_hub.atlas"
+  }
+]

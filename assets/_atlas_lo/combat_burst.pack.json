@@ -1,0 +1,24 @@
+{
+  "combat_burst": {
+    "files": [
+      {
+        "type": "spritesheet",
+        "key": "vfx_levelup_burst_sheet",
+        "url": "assets/vfx/levelup_burst.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_magnet_pickup_burst_sheet",
+        "url": "assets/vfx/magnet_pickup_burst.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      }
+    ]
+  }
+}

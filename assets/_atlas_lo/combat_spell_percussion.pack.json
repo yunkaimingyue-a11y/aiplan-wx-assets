@@ -1,0 +1,18 @@
+{
+  "combat_spell_percussion": {
+    "files": [
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_spell_percussion_0",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_spell_percussion_0.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_spell_percussion_0.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_spell_percussion_1",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_spell_percussion_1.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_spell_percussion_1.json"
+      }
+    ]
+  }
+}

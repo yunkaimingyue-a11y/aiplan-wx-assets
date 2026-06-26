@@ -1,0 +1,135 @@
+{
+  "hub_class_codex": {
+    "files": [
+      {
+        "type": "image",
+        "key": "codex_portrait_full_yuanqi",
+        "url": "assets/_atlas_lo/hub_class_codex/codex_portrait_full_yuanqi.webp"
+      },
+      {
+        "type": "image",
+        "key": "codex_portrait_full_fentian",
+        "url": "assets/_atlas_lo/hub_class_codex/codex_portrait_full_fentian.webp"
+      },
+      {
+        "type": "image",
+        "key": "codex_portrait_full_xueshi",
+        "url": "assets/_atlas_lo/hub_class_codex/codex_portrait_full_xueshi.webp"
+      },
+      {
+        "type": "image",
+        "key": "codex_portrait_full_guwang",
+        "url": "assets/_atlas_lo/hub_class_codex/codex_portrait_full_guwang.webp"
+      },
+      {
+        "type": "image",
+        "key": "codex_portrait_full_hunxiu",
+        "url": "assets/_atlas_lo/hub_class_codex/codex_portrait_full_hunxiu.webp"
+      },
+      {
+        "type": "image",
+        "key": "codex_jade_slip",
+        "url": "assets/_atlas_lo/hub_class_codex/codex_jade_slip.webp"
+      },
+      {
+        "type": "image",
+        "key": "codex_jade_slip_locked",
+        "url": "assets/_atlas_lo/hub_class_codex/codex_jade_slip_locked.webp"
+      },
+      {
+        "type": "image",
+        "key": "codex_titlebar_scroll",
+        "url": "assets/_atlas_lo/hub_class_codex/codex_titlebar_scroll.webp"
+      },
+      {
+        "type": "image",
+        "key": "codex_modal_bg",
+        "url": "assets/_atlas_lo/hub_class_codex/codex_modal_bg.webp"
+      },
+      {
+        "type": "image",
+        "key": "codex_description_scroll",
+        "url": "assets/_atlas_lo/hub_class_codex/codex_description_scroll.webp"
+      },
+      {
+        "type": "image",
+        "key": "codex_cta_lacquer",
+        "url": "assets/_atlas_lo/hub_class_codex/codex_cta_lacquer.webp"
+      },
+      {
+        "type": "image",
+        "key": "codex_array_ring",
+        "url": "assets/_atlas_lo/hub_class_codex/codex_array_ring.webp"
+      },
+      {
+        "type": "image",
+        "key": "codex_cta_lacquer_v2",
+        "url": "assets/_atlas_lo/hub_class_codex/codex_cta_lacquer_v2.webp"
+      },
+      {
+        "type": "image",
+        "key": "icon_codex_close",
+        "url": "assets/_atlas_lo/hub_class_codex/icon_codex_close.webp"
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_codex_qi_swirl_sheet",
+        "url": "assets/vfx/codex_qi_swirl.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "image",
+        "key": "codex_portrait_full_qinglian",
+        "url": "assets/_atlas_lo/hub_class_codex/codex_portrait_full_qinglian.webp"
+      },
+      {
+        "type": "image",
+        "key": "codex_portrait_full_zilei",
+        "url": "assets/_atlas_lo/hub_class_codex/codex_portrait_full_zilei.webp"
+      },
+      {
+        "type": "image",
+        "key": "codex_portrait_full_tuntianjiao",
+        "url": "assets/_atlas_lo/hub_class_codex/codex_portrait_full_tuntianjiao.webp"
+      },
+      {
+        "type": "image",
+        "key": "codex_portrait_full_zhishui",
+        "url": "assets/_atlas_lo/hub_class_codex/codex_portrait_full_zhishui.webp"
+      },
+      {
+        "type": "image",
+        "key": "codex_portrait_full_wanyou",
+        "url": "assets/_atlas_lo/hub_class_codex/codex_portrait_full_wanyou.webp"
+      },
+      {
+        "type": "image",
+        "key": "codex_portrait_full_liuguang",
+        "url": "assets/_atlas_lo/hub_class_codex/codex_portrait_full_liuguang.webp"
+      },
+      {
+        "type": "image",
+        "key": "codex_portrait_full_ranwen",
+        "url": "assets/_atlas_lo/hub_class_codex/codex_portrait_full_ranwen.webp"
+      },
+      {
+        "type": "image",
+        "key": "codex_portrait_full_hanshan",
+        "url": "assets/_atlas_lo/hub_class_codex/codex_portrait_full_hanshan.webp"
+      },
+      {
+        "type": "image",
+        "key": "codex_portrait_full_gouhun",
+        "url": "assets/_atlas_lo/hub_class_codex/codex_portrait_full_gouhun.webp"
+      },
+      {
+        "type": "image",
+        "key": "codex_portrait_full_gangfeng",
+        "url": "assets/_atlas_lo/hub_class_codex/codex_portrait_full_gangfeng.webp"
+      }
+    ]
+  }
+}

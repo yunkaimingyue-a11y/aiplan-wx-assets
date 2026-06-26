@@ -1,0 +1,63 @@
+{
+  "combat_op_zilei": {
+    "files": [
+      {
+        "type": "atlas",
+        "key": "gu_creature_op_zilei",
+        "textureURL": "assets/gu/gu_creature_op_zilei.webp",
+        "atlasURL": "assets/gu/gu_creature_op_zilei.json"
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_zilei_signature_stun_net_sheet",
+        "url": "assets/op_zilei/zilei_signature_stun_net.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "image",
+        "key": "opgu_zilei_creator",
+        "url": "assets/_atlas_lo/combat_op_zilei/opgu_zilei_creator.webp"
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_zilei_impact_small_sheet",
+        "url": "assets/op_zilei/zilei_impact_small.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_zilei_impact_big_sheet",
+        "url": "assets/op_zilei/zilei_impact_big.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "image",
+        "key": "vfx_zilei_residue_scorch",
+        "url": "assets/_atlas_lo/combat_op_zilei/vfx_zilei_residue_scorch.webp"
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_zilei_cast_tell_sheet",
+        "url": "assets/op_zilei/zilei_cast_tell.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "audio",
+        "key": "sfx_zilei_strike",
+        "url": "assets/op_zilei/sfx_zilei_strike.ogg"
+      }
+    ]
+  }
+}

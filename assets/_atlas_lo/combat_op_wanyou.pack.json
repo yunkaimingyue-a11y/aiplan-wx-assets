@@ -1,0 +1,20 @@
+{
+  "combat_op_wanyou": {
+    "files": [
+      {
+        "type": "spritesheet",
+        "key": "stage_transform_sheet",
+        "url": "assets/op_wanyou/stage_transform_sheet.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "audio",
+        "key": "sfx_wanyou_transform",
+        "url": "assets/op_wanyou/sfx_wanyou_transform.ogg"
+      }
+    ]
+  }
+}

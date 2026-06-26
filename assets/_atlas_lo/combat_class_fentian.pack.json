@@ -1,0 +1,39 @@
+{
+  "combat_class_fentian": {
+    "files": [
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_fentian_0",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_fentian_0.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_fentian_0.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_fentian_1",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_fentian_1.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_fentian_1.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_fentian_2",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_fentian_2.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_fentian_2.json"
+      },
+      {
+        "type": "image",
+        "key": "vfx_fire_scorpion_residue_decal",
+        "url": "assets/_atlas_lo/combat_class_fentian/vfx_fire_scorpion_residue_decal.webp"
+      },
+      {
+        "type": "image",
+        "key": "ground_fire_fentian_carved",
+        "url": "assets/_atlas_lo/combat_class_fentian/ground_fire_fentian_carved.webp"
+      },
+      {
+        "type": "image",
+        "key": "fentian_heat_spine",
+        "url": "assets/_atlas_lo/combat_class_fentian/fentian_heat_spine.webp"
+      }
+    ]
+  }
+}

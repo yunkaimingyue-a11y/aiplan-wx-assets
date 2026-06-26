@@ -1,0 +1,12 @@
+{
+  "combat_rare_evolution": {
+    "files": [
+      {
+        "type": "atlas",
+        "key": "vfx_master_0",
+        "textureURL": "assets/vfx/_master/vfx_master_0.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_0.json"
+      }
+    ]
+  }
+}

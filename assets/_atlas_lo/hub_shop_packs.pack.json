@@ -1,0 +1,111 @@
+{
+  "hub_shop_packs": {
+    "files": [
+      {
+        "type": "image",
+        "key": "pack_gem_0",
+        "url": "assets/_atlas_lo/hub_shop_packs/pack_gem_0.webp"
+      },
+      {
+        "type": "image",
+        "key": "pack_gem_1",
+        "url": "assets/_atlas_lo/hub_shop_packs/pack_gem_1.webp"
+      },
+      {
+        "type": "image",
+        "key": "pack_gem_2",
+        "url": "assets/_atlas_lo/hub_shop_packs/pack_gem_2.webp"
+      },
+      {
+        "type": "image",
+        "key": "pack_gem_3",
+        "url": "assets/_atlas_lo/hub_shop_packs/pack_gem_3.webp"
+      },
+      {
+        "type": "image",
+        "key": "pack_gem_4",
+        "url": "assets/_atlas_lo/hub_shop_packs/pack_gem_4.webp"
+      },
+      {
+        "type": "image",
+        "key": "pack_gem_5",
+        "url": "assets/_atlas_lo/hub_shop_packs/pack_gem_5.webp"
+      },
+      {
+        "type": "image",
+        "key": "pack_coin_0",
+        "url": "assets/_atlas_lo/hub_shop_packs/pack_coin_0.webp"
+      },
+      {
+        "type": "image",
+        "key": "pack_coin_1",
+        "url": "assets/_atlas_lo/hub_shop_packs/pack_coin_1.webp"
+      },
+      {
+        "type": "image",
+        "key": "pack_coin_2",
+        "url": "assets/_atlas_lo/hub_shop_packs/pack_coin_2.webp"
+      },
+      {
+        "type": "image",
+        "key": "shop_shenqi_hoard",
+        "url": "assets/_atlas_lo/hub_shop_packs/shop_shenqi_hoard.webp"
+      },
+      {
+        "type": "image",
+        "key": "shop_box_shi",
+        "url": "assets/_atlas_lo/hub_shop_packs/shop_box_shi.webp"
+      },
+      {
+        "type": "image",
+        "key": "shop_box_xian",
+        "url": "assets/_atlas_lo/hub_shop_packs/shop_box_xian.webp"
+      },
+      {
+        "type": "image",
+        "key": "shop_gift_pouch",
+        "url": "assets/_atlas_lo/hub_shop_packs/shop_gift_pouch.webp"
+      },
+      {
+        "type": "image",
+        "key": "reveal_box_closed",
+        "url": "assets/_atlas_lo/hub_shop_packs/reveal_box_closed.webp"
+      },
+      {
+        "type": "image",
+        "key": "reveal_box_open",
+        "url": "assets/_atlas_lo/hub_shop_packs/reveal_box_open.webp"
+      },
+      {
+        "type": "image",
+        "key": "shop_cocoon_hoard",
+        "url": "assets/_atlas_lo/hub_shop_packs/shop_cocoon_hoard.webp"
+      },
+      {
+        "type": "image",
+        "key": "cocoon_dead_white",
+        "url": "assets/_atlas_lo/hub_shop_packs/cocoon_dead_white.webp"
+      },
+      {
+        "type": "image",
+        "key": "cocoon_dead_green",
+        "url": "assets/_atlas_lo/hub_shop_packs/cocoon_dead_green.webp"
+      },
+      {
+        "type": "image",
+        "key": "cocoon_dead_blue",
+        "url": "assets/_atlas_lo/hub_shop_packs/cocoon_dead_blue.webp"
+      },
+      {
+        "type": "image",
+        "key": "cocoon_dead_purple",
+        "url": "assets/_atlas_lo/hub_shop_packs/cocoon_dead_purple.webp"
+      },
+      {
+        "type": "image",
+        "key": "cocoon_dead_gold",
+        "url": "assets/_atlas_lo/hub_shop_packs/cocoon_dead_gold.webp"
+      }
+    ]
+  }
+}

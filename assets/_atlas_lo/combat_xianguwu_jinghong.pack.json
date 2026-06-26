@@ -1,0 +1,106 @@
+{
+  "combat_xianguwu_jinghong": {
+    "files": [
+      {
+        "type": "image",
+        "key": "xianguwu_jinghong_deck",
+        "url": "assets/_atlas_lo/combat_xianguwu_jinghong/xianguwu_jinghong_deck.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_jinghong_glyph",
+        "url": "assets/_atlas_lo/combat_xianguwu_jinghong/xianguwu_jinghong_glyph.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_jinghong_soul_ring",
+        "url": "assets/_atlas_lo/combat_xianguwu_jinghong/xianguwu_jinghong_soul_ring.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_jinghong_crane",
+        "url": "assets/_atlas_lo/combat_xianguwu_jinghong/xianguwu_jinghong_crane.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_jinghong_pillar",
+        "url": "assets/_atlas_lo/combat_xianguwu_jinghong/xianguwu_jinghong_pillar.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_jinghong_banner",
+        "url": "assets/_atlas_lo/combat_xianguwu_jinghong/xianguwu_jinghong_banner.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_jinghong_ghostfire",
+        "url": "assets/_atlas_lo/combat_xianguwu_jinghong/xianguwu_jinghong_ghostfire.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_jinghong_pedestal",
+        "url": "assets/_atlas_lo/combat_xianguwu_jinghong/xianguwu_jinghong_pedestal.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_jinghong_shards",
+        "url": "assets/_atlas_lo/combat_xianguwu_jinghong/xianguwu_jinghong_shards.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_jinghong_chain",
+        "url": "assets/_atlas_lo/combat_xianguwu_jinghong/xianguwu_jinghong_chain.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_jinghong_storm",
+        "url": "assets/_atlas_lo/combat_xianguwu_jinghong/xianguwu_jinghong_storm.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_jinghong_deity",
+        "url": "assets/_atlas_lo/combat_xianguwu_jinghong/xianguwu_jinghong_deity.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_jinghong_suction",
+        "url": "assets/_atlas_lo/combat_xianguwu_jinghong/xianguwu_jinghong_suction.webp"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_jinghong_summon",
+        "url": "assets/audio/xianguwu/sfx_jinghong_summon.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_jinghong_lure",
+        "url": "assets/audio/xianguwu/sfx_jinghong_lure.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_jinghong_kill",
+        "url": "assets/audio/xianguwu/sfx_jinghong_kill.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_jinghong_charge",
+        "url": "assets/audio/xianguwu/sfx_jinghong_charge.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_jinghong_smash",
+        "url": "assets/audio/xianguwu/sfx_jinghong_smash.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_jinghong_crush",
+        "url": "assets/audio/xianguwu/sfx_jinghong_crush.ogg"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_jinghong_blood",
+        "url": "assets/_atlas_lo/combat_xianguwu_jinghong/xianguwu_jinghong_blood.webp"
+      }
+    ]
+  }
+}

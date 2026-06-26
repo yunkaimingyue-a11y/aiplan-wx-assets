@@ -1,0 +1,11 @@
+{
+  "combat_map_qingmao_tile_grass": {
+    "files": [
+      {
+        "type": "image",
+        "key": "tile_qingmao_grass",
+        "url": "assets/maps/tile_qingmao_grass.webp"
+      }
+    ]
+  }
+}

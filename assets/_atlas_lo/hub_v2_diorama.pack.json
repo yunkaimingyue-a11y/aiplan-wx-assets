@@ -1,0 +1,26 @@
+{
+  "hub_v2_diorama": {
+    "files": [
+      {
+        "type": "image",
+        "key": "map_diorama_qingmaoshan",
+        "url": "assets/_atlas_lo/hub_v2_diorama/map_diorama_qingmaoshan.webp"
+      },
+      {
+        "type": "image",
+        "key": "map_diorama_baigushan",
+        "url": "assets/_atlas_lo/hub_v2_diorama/map_diorama_baigushan.webp"
+      },
+      {
+        "type": "image",
+        "key": "map_diorama_shangliangshan",
+        "url": "assets/_atlas_lo/hub_v2_diorama/map_diorama_shangliangshan.webp"
+      },
+      {
+        "type": "image",
+        "key": "map_diorama_sanwangshan",
+        "url": "assets/_atlas_lo/hub_v2_diorama/map_diorama_sanwangshan.webp"
+      }
+    ]
+  }
+}

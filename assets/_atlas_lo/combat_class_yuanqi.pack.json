@@ -1,0 +1,38 @@
+{
+  "combat_class_yuanqi": {
+    "files": [
+      {
+        "type": "spritesheet",
+        "key": "vfx_yuanqi_gold_lock_shatter_sheet",
+        "url": "assets/vfx/yuanqi_gold_lock_shatter.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_yuanqi_0",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_yuanqi_0.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_yuanqi_0.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_yuanqi_1",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_yuanqi_1.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_yuanqi_1.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_yuanqi_2",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_yuanqi_2.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_yuanqi_2.json"
+      },
+      {
+        "type": "image",
+        "key": "vfx_jincan_residue_decal",
+        "url": "assets/_atlas_lo/combat_class_yuanqi/vfx_jincan_residue_decal.webp"
+      }
+    ]
+  }
+}

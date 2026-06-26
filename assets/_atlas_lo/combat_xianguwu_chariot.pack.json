@@ -1,0 +1,130 @@
+{
+  "combat_xianguwu_chariot": {
+    "files": [
+      {
+        "type": "image",
+        "key": "xianguwu_chariot_body",
+        "url": "assets/_atlas_lo/combat_xianguwu_chariot/xianguwu_chariot_body.webp"
+      },
+      {
+        "type": "spritesheet",
+        "key": "bone_fire_billow",
+        "url": "assets/vfx/bone_fire_billow.webp",
+        "frameConfig": {
+          "frameWidth": 163,
+          "frameHeight": 163
+        }
+      },
+      {
+        "type": "image",
+        "key": "bone_spear_projectile",
+        "url": "assets/_atlas_lo/combat_xianguwu_chariot/bone_spear_projectile.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_chariot_wheel",
+        "url": "assets/_atlas_lo/combat_xianguwu_chariot/xianguwu_chariot_wheel.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_chariot_driver",
+        "url": "assets/_atlas_lo/combat_xianguwu_chariot/xianguwu_chariot_driver.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_chariot_silk",
+        "url": "assets/_atlas_lo/combat_xianguwu_chariot/xianguwu_chariot_silk.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_chariot_smoke",
+        "url": "assets/_atlas_lo/combat_xianguwu_chariot/xianguwu_chariot_smoke.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_chariot_streamer",
+        "url": "assets/_atlas_lo/combat_xianguwu_chariot/xianguwu_chariot_streamer.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_chariot_dangle",
+        "url": "assets/_atlas_lo/combat_xianguwu_chariot/xianguwu_chariot_dangle.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_chariot_debris_skull",
+        "url": "assets/_atlas_lo/combat_xianguwu_chariot/xianguwu_chariot_debris_skull.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_gnaw_skull",
+        "url": "assets/_atlas_lo/combat_xianguwu_chariot/xianguwu_gnaw_skull.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_gnaw_skull_closed",
+        "url": "assets/_atlas_lo/combat_xianguwu_chariot/xianguwu_gnaw_skull_closed.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_gnaw_skull_mid",
+        "url": "assets/_atlas_lo/combat_xianguwu_chariot/xianguwu_gnaw_skull_mid.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_chariot_debris_femur",
+        "url": "assets/_atlas_lo/combat_xianguwu_chariot/xianguwu_chariot_debris_femur.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_chariot_debris_rib",
+        "url": "assets/_atlas_lo/combat_xianguwu_chariot/xianguwu_chariot_debris_rib.webp"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_xianguwu_crash",
+        "url": "assets/audio/xianguwu/sfx_xianguwu_crash.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_xianguwu_bone_shatter_1",
+        "url": "assets/audio/xianguwu/sfx_xianguwu_bone_shatter_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_xianguwu_bone_shatter_2",
+        "url": "assets/audio/xianguwu/sfx_xianguwu_bone_shatter_2.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_xianguwu_bone_shatter_3",
+        "url": "assets/audio/xianguwu/sfx_xianguwu_bone_shatter_3.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_xianguwu_yinqi_screech",
+        "url": "assets/audio/xianguwu/sfx_xianguwu_yinqi_screech.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_xianguwu_blood_spurt_1",
+        "url": "assets/audio/xianguwu/sfx_xianguwu_blood_spurt_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_xianguwu_blood_spurt_2",
+        "url": "assets/audio/xianguwu/sfx_xianguwu_blood_spurt_2.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_xianguwu_crush",
+        "url": "assets/audio/xianguwu/sfx_xianguwu_crush.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_xianguwu_rumble",
+        "url": "assets/audio/xianguwu/sfx_xianguwu_rumble.ogg"
+      }
+    ]
+  }
+}

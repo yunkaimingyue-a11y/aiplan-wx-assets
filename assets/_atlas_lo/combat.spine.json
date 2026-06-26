@@ -1,0 +1,22 @@
+[
+  {
+    "type": "spineJson",
+    "key": "hero-data",
+    "url": "assets/spine/hero.json"
+  },
+  {
+    "type": "spineAtlas",
+    "key": "hero-atlas",
+    "url": "assets/spine/hero.atlas"
+  },
+  {
+    "type": "spineJson",
+    "key": "stone_guardian-data",
+    "url": "assets/spine/stone_guardian.json"
+  },
+  {
+    "type": "spineAtlas",
+    "key": "stone_guardian-atlas",
+    "url": "assets/spine/stone_guardian.atlas"
+  }
+]

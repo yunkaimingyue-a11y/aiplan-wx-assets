@@ -1,0 +1,34 @@
+{
+  "combat_class_miaoshou": {
+    "files": [
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_miaoshou_0",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_miaoshou_0.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_miaoshou_0.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_miaoshou_1",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_miaoshou_1.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_miaoshou_1.json"
+      },
+      {
+        "type": "atlas",
+        "key": "gu_creature_miaoshou",
+        "textureURL": "assets/gu/gu_creature_miaoshou.webp",
+        "atlasURL": "assets/gu/gu_creature_miaoshou.json"
+      },
+      {
+        "type": "image",
+        "key": "opgu_miaoshou_creator",
+        "url": "assets/_atlas_lo/combat_class_miaoshou/opgu_miaoshou_creator.webp"
+      },
+      {
+        "type": "image",
+        "key": "vfx_miaoshou_residue_decal",
+        "url": "assets/_atlas_lo/combat_class_miaoshou/vfx_miaoshou_residue_decal.webp"
+      }
+    ]
+  }
+}

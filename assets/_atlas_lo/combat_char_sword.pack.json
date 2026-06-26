@@ -1,0 +1,34 @@
+{
+  "combat_char_sword": {
+    "files": [
+      {
+        "type": "spritesheet",
+        "key": "vfx_sword_wave_impact_sheet",
+        "url": "assets/vfx/vfx_sword_wave_impact.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "audio",
+        "key": "sfx_sword_wave_cast",
+        "url": "assets/audio/sfx_sword_wave_cast.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_sword_wave_impact",
+        "url": "assets/audio/sfx_sword_wave_impact.m4a"
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_sword_wave_body_sheet",
+        "url": "assets/vfx/vfx_sword_wave_body.webp",
+        "frameConfig": {
+          "frameWidth": 512,
+          "frameHeight": 258
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "combat_class_xuanbing": {
+    "files": [
+      {
+        "type": "atlas",
+        "key": "gu_creature_xuanbing",
+        "textureURL": "assets/gu/gu_creature_xuanbing.webp",
+        "atlasURL": "assets/gu/gu_creature_xuanbing.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_xuanbing_0",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_xuanbing_0.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_xuanbing_0.json"
+      },
+      {
+        "type": "image",
+        "key": "opgu_xuanbing_creator",
+        "url": "assets/_atlas_lo/combat_class_xuanbing/opgu_xuanbing_creator.webp"
+      },
+      {
+        "type": "image",
+        "key": "vfx_xuanbing_residue_decal",
+        "url": "assets/_atlas_lo/combat_class_xuanbing/vfx_xuanbing_residue_decal.webp"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_xuanbing_shatter",
+        "url": "assets/audio/sfx_xuanbing_shatter.ogg"
+      }
+    ]
+  }
+}

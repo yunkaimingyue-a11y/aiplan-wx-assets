@@ -1,0 +1,46 @@
+{
+  "combat_map_sanwang_shan": {
+    "files": [
+      {
+        "type": "image",
+        "key": "tile_sanwang_warrock",
+        "url": "assets/_atlas_lo/combat_map_sanwang_shan/tile_sanwang_warrock.webp"
+      },
+      {
+        "type": "image",
+        "key": "tile_sanwang_altar",
+        "url": "assets/_atlas_lo/combat_map_sanwang_shan/tile_sanwang_altar.webp"
+      },
+      {
+        "type": "image",
+        "key": "tile_sanwang_slate",
+        "url": "assets/_atlas_lo/combat_map_sanwang_shan/tile_sanwang_slate.webp"
+      },
+      {
+        "type": "json",
+        "key": "sprite-manifest-sanwang_shan",
+        "url": "assets/sprites/sanwang_shan.json"
+      },
+      {
+        "type": "image",
+        "key": "sanwang_shan__p0",
+        "url": "assets/sprites/sanwang_shan__p0.webp"
+      },
+      {
+        "type": "image",
+        "key": "boundary_sanwang_pillar",
+        "url": "assets/_atlas_lo/combat_map_sanwang_shan/boundary_sanwang_pillar.webp"
+      },
+      {
+        "type": "image",
+        "key": "boundary_sanwang_war_drum",
+        "url": "assets/_atlas_lo/combat_map_sanwang_shan/boundary_sanwang_war_drum.webp"
+      },
+      {
+        "type": "image",
+        "key": "cauldron_sanwang",
+        "url": "assets/_atlas_lo/combat_map_sanwang_shan/cauldron_sanwang.webp"
+      }
+    ]
+  }
+}

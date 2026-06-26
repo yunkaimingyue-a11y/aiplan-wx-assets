@@ -1,0 +1,26 @@
+{
+  "combat_class_xingyuan": {
+    "files": [
+      {
+        "type": "atlas",
+        "key": "gu_creature_xingyuan",
+        "textureURL": "assets/gu/gu_creature_xingyuan.webp",
+        "atlasURL": "assets/gu/gu_creature_xingyuan.json"
+      },
+      {
+        "type": "image",
+        "key": "opgu_xingyuan_creator",
+        "url": "assets/_atlas_lo/combat_class_xingyuan/opgu_xingyuan_creator.webp"
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_xingyuan_starburst_impact_sheet",
+        "url": "assets/vfx/xingyuan_starburst_impact.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "combat_ceremony": {
+    "files": [
+      {
+        "type": "image",
+        "key": "sect_awakening_cutin_yuanqi",
+        "url": "assets/_atlas_lo/combat_ceremony/sect_awakening_cutin_yuanqi.webp"
+      },
+      {
+        "type": "image",
+        "key": "sect_awakening_cutin_fentian",
+        "url": "assets/_atlas_lo/combat_ceremony/sect_awakening_cutin_fentian.webp"
+      },
+      {
+        "type": "image",
+        "key": "sect_awakening_cutin_xueshi",
+        "url": "assets/_atlas_lo/combat_ceremony/sect_awakening_cutin_xueshi.webp"
+      },
+      {
+        "type": "image",
+        "key": "sect_awakening_cutin_guwang",
+        "url": "assets/_atlas_lo/combat_ceremony/sect_awakening_cutin_guwang.webp"
+      },
+      {
+        "type": "image",
+        "key": "sect_awakening_cutin_hunxiu",
+        "url": "assets/_atlas_lo/combat_ceremony/sect_awakening_cutin_hunxiu.webp"
+      },
+      {
+        "type": "image",
+        "key": "first_gu_contract_yuanqi_v1",
+        "url": "assets/_atlas_lo/combat_ceremony/first_gu_contract_yuanqi_v1.webp"
+      }
+    ]
+  }
+}

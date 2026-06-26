@@ -1,0 +1,34 @@
+{
+  "combat_class_xumi": {
+    "files": [
+      {
+        "type": "atlas",
+        "key": "gu_creature_xumi",
+        "textureURL": "assets/gu/gu_creature_xumi.webp",
+        "atlasURL": "assets/gu/gu_creature_xumi.json"
+      },
+      {
+        "type": "image",
+        "key": "opgu_xumi_creator",
+        "url": "assets/_atlas_lo/combat_class_xumi/opgu_xumi_creator.webp"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_xumi_0",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_xumi_0.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_xumi_0.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_xumi_1",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_xumi_1.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_xumi_1.json"
+      },
+      {
+        "type": "image",
+        "key": "vfx_xumi_residue_decal",
+        "url": "assets/_atlas_lo/combat_class_xumi/vfx_xumi_residue_decal.webp"
+      }
+    ]
+  }
+}

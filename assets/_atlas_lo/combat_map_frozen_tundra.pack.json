@@ -1,0 +1,46 @@
+{
+  "combat_map_frozen_tundra": {
+    "files": [
+      {
+        "type": "image",
+        "key": "tile_frozen_ice",
+        "url": "assets/maps/tile_frozen_ice.webp"
+      },
+      {
+        "type": "image",
+        "key": "boundary_ice_pillar",
+        "url": "assets/_atlas_lo/combat_map_frozen_tundra/boundary_ice_pillar.webp"
+      },
+      {
+        "type": "image",
+        "key": "boundary_frozen_tree",
+        "url": "assets/_atlas_lo/combat_map_frozen_tundra/boundary_frozen_tree.webp"
+      },
+      {
+        "type": "image",
+        "key": "boundary_frosted_bones",
+        "url": "assets/_atlas_lo/combat_map_frozen_tundra/boundary_frosted_bones.webp"
+      },
+      {
+        "type": "json",
+        "key": "sprite-manifest-frozen_tundra",
+        "url": "assets/sprites/frozen_tundra.json"
+      },
+      {
+        "type": "image",
+        "key": "frozen_tundra__p0",
+        "url": "assets/sprites/frozen_tundra__p0.webp"
+      },
+      {
+        "type": "image",
+        "key": "frozen_tundra__p1",
+        "url": "assets/sprites/frozen_tundra__p1.webp"
+      },
+      {
+        "type": "image",
+        "key": "frozen_tundra__p2",
+        "url": "assets/sprites/frozen_tundra__p2.webp"
+      }
+    ]
+  }
+}

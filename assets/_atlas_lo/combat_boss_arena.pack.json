@@ -1,0 +1,11 @@
+{
+  "combat_boss_arena": {
+    "files": [
+      {
+        "type": "image",
+        "key": "boss_arena_sigil",
+        "url": "assets/_atlas_lo/combat_boss_arena/boss_arena_sigil.webp"
+      }
+    ]
+  }
+}

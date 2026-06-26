@@ -1,0 +1,33 @@
+{
+  "combat_class_feiguang": {
+    "files": [
+      {
+        "type": "atlas",
+        "key": "gu_creature_feiguang",
+        "textureURL": "assets/gu/gu_creature_feiguang.webp",
+        "atlasURL": "assets/gu/gu_creature_feiguang.json"
+      },
+      {
+        "type": "image",
+        "key": "opgu_feiguang_creator",
+        "url": "assets/_atlas_lo/combat_class_feiguang/opgu_feiguang_creator.webp"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_feiguang_0",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_feiguang_0.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_feiguang_0.json"
+      },
+      {
+        "type": "image",
+        "key": "vfx_feiguang_residue_decal",
+        "url": "assets/_atlas_lo/combat_class_feiguang/vfx_feiguang_residue_decal.webp"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_feiguang_dash_0",
+        "url": "assets/audio/sfx_feiguang_dash_0.m4a"
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "combat_char_arrow": {
+    "files": [
+      {
+        "type": "spritesheet",
+        "key": "vfx_arrow_impact_sheet",
+        "url": "assets/vfx/vfx_arrow_impact.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "audio",
+        "key": "sfx_bow_cast",
+        "url": "assets/audio/sfx_bow_cast.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_arrow_impact",
+        "url": "assets/audio/sfx_arrow_impact.m4a"
+      },
+      {
+        "type": "image",
+        "key": "proj_snow_arrow",
+        "url": "assets/_atlas_lo/combat_char_arrow/proj_snow_arrow.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "combat_op_hanshanlong": {
+    "files": [
+      {
+        "type": "image",
+        "key": "mountain_aura",
+        "url": "assets/_atlas_lo/combat_op_hanshanlong/mountain_aura.webp"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_hanshan_shanyue",
+        "url": "assets/op_hanshanlong/sfx_hanshan_shanyue.ogg"
+      }
+    ]
+  }
+}

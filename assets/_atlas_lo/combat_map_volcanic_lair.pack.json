@@ -1,0 +1,51 @@
+{
+  "combat_map_volcanic_lair": {
+    "files": [
+      {
+        "type": "image",
+        "key": "tile_volcanic_rock",
+        "url": "assets/maps/tile_volcanic_rock.webp"
+      },
+      {
+        "type": "image",
+        "key": "boundary_obsidian_pillar",
+        "url": "assets/_atlas_lo/combat_map_volcanic_lair/boundary_obsidian_pillar.webp"
+      },
+      {
+        "type": "image",
+        "key": "boundary_charred_tree",
+        "url": "assets/_atlas_lo/combat_map_volcanic_lair/boundary_charred_tree.webp"
+      },
+      {
+        "type": "image",
+        "key": "boundary_lava_skull",
+        "url": "assets/_atlas_lo/combat_map_volcanic_lair/boundary_lava_skull.webp"
+      },
+      {
+        "type": "json",
+        "key": "sprite-manifest-volcanic_lair",
+        "url": "assets/sprites/volcanic_lair.json"
+      },
+      {
+        "type": "image",
+        "key": "volcanic_lair__p0",
+        "url": "assets/sprites/volcanic_lair__p0.webp"
+      },
+      {
+        "type": "image",
+        "key": "volcanic_lair__p1",
+        "url": "assets/sprites/volcanic_lair__p1.webp"
+      },
+      {
+        "type": "image",
+        "key": "volcanic_lair__p2",
+        "url": "assets/sprites/volcanic_lair__p2.webp"
+      },
+      {
+        "type": "image",
+        "key": "volcanic_lair__p3",
+        "url": "assets/sprites/volcanic_lair__p3.webp"
+      }
+    ]
+  }
+}

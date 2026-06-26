@@ -1,0 +1,41 @@
+{
+  "combat_xianguwu_wuzuniao": {
+    "files": [
+      {
+        "type": "image",
+        "key": "wuzu_pose_level",
+        "url": "assets/_atlas_lo/combat_xianguwu_wuzuniao/wuzu_pose_level.webp"
+      },
+      {
+        "type": "image",
+        "key": "wuzu_pose_dive",
+        "url": "assets/_atlas_lo/combat_xianguwu_wuzuniao/wuzu_pose_dive.webp"
+      },
+      {
+        "type": "image",
+        "key": "wuzu_pose_climb",
+        "url": "assets/_atlas_lo/combat_xianguwu_wuzuniao/wuzu_pose_climb.webp"
+      },
+      {
+        "type": "image",
+        "key": "wuzu_pose_descend",
+        "url": "assets/_atlas_lo/combat_xianguwu_wuzuniao/wuzu_pose_descend.webp"
+      },
+      {
+        "type": "image",
+        "key": "wuzu_pose_wind",
+        "url": "assets/_atlas_lo/combat_xianguwu_wuzuniao/wuzu_pose_wind.webp"
+      },
+      {
+        "type": "image",
+        "key": "wuzu_pose_flap_up",
+        "url": "assets/_atlas_lo/combat_xianguwu_wuzuniao/wuzu_pose_flap_up.webp"
+      },
+      {
+        "type": "image",
+        "key": "wuzu_pose_flap_down",
+        "url": "assets/_atlas_lo/combat_xianguwu_wuzuniao/wuzu_pose_flap_down.webp"
+      }
+    ]
+  }
+}

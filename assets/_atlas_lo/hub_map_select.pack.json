@@ -1,0 +1,116 @@
+{
+  "hub_map_select": {
+    "files": [
+      {
+        "type": "image",
+        "key": "map_preview_qingmao_courtyard",
+        "url": "assets/_atlas_lo/hub_map_select/map_preview_qingmao_courtyard.webp"
+      },
+      {
+        "type": "image",
+        "key": "map_preview_qingmao_backridge",
+        "url": "assets/_atlas_lo/hub_map_select/map_preview_qingmao_backridge.webp"
+      },
+      {
+        "type": "image",
+        "key": "map_preview_qingmao_wolf_pass",
+        "url": "assets/_atlas_lo/hub_map_select/map_preview_qingmao_wolf_pass.webp"
+      },
+      {
+        "type": "image",
+        "key": "map_preview_qingmao_wolf_tide",
+        "url": "assets/_atlas_lo/hub_map_select/map_preview_qingmao_wolf_tide.webp"
+      },
+      {
+        "type": "image",
+        "key": "map_preview_baigu_corridor",
+        "url": "assets/_atlas_lo/hub_map_select/map_preview_baigu_corridor.webp"
+      },
+      {
+        "type": "image",
+        "key": "map_preview_baigu_ritual",
+        "url": "assets/_atlas_lo/hub_map_select/map_preview_baigu_ritual.webp"
+      },
+      {
+        "type": "image",
+        "key": "map_preview_baigu_breakout",
+        "url": "assets/_atlas_lo/hub_map_select/map_preview_baigu_breakout.webp"
+      },
+      {
+        "type": "image",
+        "key": "map_preview_baigushan_wuzu_flight",
+        "url": "assets/_atlas_lo/hub_map_select/map_preview_baigushan_wuzu_flight.webp"
+      },
+      {
+        "type": "image",
+        "key": "map_preview_shangliang_camp",
+        "url": "assets/_atlas_lo/hub_map_select/map_preview_shangliang_camp.webp"
+      },
+      {
+        "type": "image",
+        "key": "map_preview_shangliang_bazaar",
+        "url": "assets/_atlas_lo/hub_map_select/map_preview_shangliang_bazaar.webp"
+      },
+      {
+        "type": "image",
+        "key": "map_preview_shangliang_defile",
+        "url": "assets/_atlas_lo/hub_map_select/map_preview_shangliang_defile.webp"
+      },
+      {
+        "type": "image",
+        "key": "map_preview_shangliang_caravan_run",
+        "url": "assets/_atlas_lo/hub_map_select/map_preview_shangliang_caravan_run.webp"
+      },
+      {
+        "type": "image",
+        "key": "map_preview_sanwang_approach",
+        "url": "assets/_atlas_lo/hub_map_select/map_preview_sanwang_approach.webp"
+      },
+      {
+        "type": "image",
+        "key": "map_preview_sanwang_pillars",
+        "url": "assets/_atlas_lo/hub_map_select/map_preview_sanwang_pillars.webp"
+      },
+      {
+        "type": "image",
+        "key": "map_preview_sanwang_forge_yard",
+        "url": "assets/_atlas_lo/hub_map_select/map_preview_sanwang_forge_yard.webp"
+      },
+      {
+        "type": "image",
+        "key": "map_preview_sanwang_lianzhidingyanyou",
+        "url": "assets/_atlas_lo/hub_map_select/map_preview_sanwang_lianzhidingyanyou.webp"
+      },
+      {
+        "type": "image",
+        "key": "difficulty_sigil_d0",
+        "url": "assets/_atlas_lo/hub_map_select/difficulty_sigil_d0.webp"
+      },
+      {
+        "type": "image",
+        "key": "difficulty_sigil_d1",
+        "url": "assets/_atlas_lo/hub_map_select/difficulty_sigil_d1.webp"
+      },
+      {
+        "type": "image",
+        "key": "difficulty_sigil_d2",
+        "url": "assets/_atlas_lo/hub_map_select/difficulty_sigil_d2.webp"
+      },
+      {
+        "type": "image",
+        "key": "difficulty_sigil_d3",
+        "url": "assets/_atlas_lo/hub_map_select/difficulty_sigil_d3.webp"
+      },
+      {
+        "type": "image",
+        "key": "difficulty_sigil_d4",
+        "url": "assets/_atlas_lo/hub_map_select/difficulty_sigil_d4.webp"
+      },
+      {
+        "type": "image",
+        "key": "difficulty_sigil_d5",
+        "url": "assets/_atlas_lo/hub_map_select/difficulty_sigil_d5.webp"
+      }
+    ]
+  }
+}

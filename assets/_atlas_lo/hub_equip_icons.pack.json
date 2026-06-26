@@ -1,0 +1,36 @@
+{
+  "hub_equip_icons": {
+    "files": [
+      {
+        "type": "atlas",
+        "key": "equip_icons",
+        "textureURL": "assets/equip/equip_icons.webp",
+        "atlasURL": "assets/equip/equip_icons.json"
+      },
+      {
+        "type": "atlas",
+        "key": "item_icons",
+        "textureURL": "assets/icons/item_icons.webp",
+        "atlasURL": "assets/icons/item_icons.json"
+      },
+      {
+        "type": "atlas",
+        "key": "weapon_icons",
+        "textureURL": "assets/icons/weapon_icons.webp",
+        "atlasURL": "assets/icons/weapon_icons.json"
+      },
+      {
+        "type": "atlas",
+        "key": "accessory_icons",
+        "textureURL": "assets/icons/accessory_icons.webp",
+        "atlasURL": "assets/icons/accessory_icons.json"
+      },
+      {
+        "type": "atlas",
+        "key": "accessory_boxes",
+        "textureURL": "assets/icons/accessory_boxes.webp",
+        "atlasURL": "assets/icons/accessory_boxes.json"
+      }
+    ]
+  }
+}

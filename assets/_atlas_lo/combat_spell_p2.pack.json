@@ -1,0 +1,51 @@
+{
+  "combat_spell_p2": {
+    "files": [
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_spell_p2_0",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_spell_p2_0.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_spell_p2_0.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_spell_p2_1",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_spell_p2_1.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_spell_p2_1.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_spell_p2_2",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_spell_p2_2.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_spell_p2_2.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_spell_p2_3",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_spell_p2_3.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_spell_p2_3.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_spell_p2_4",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_spell_p2_4.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_spell_p2_4.json"
+      },
+      {
+        "type": "image",
+        "key": "yinxing_starmap",
+        "url": "assets/_atlas_lo/combat_spell_p2/yinxing_starmap.webp"
+      },
+      {
+        "type": "image",
+        "key": "yinxing_meteor",
+        "url": "assets/_atlas_lo/combat_spell_p2/yinxing_meteor.webp"
+      },
+      {
+        "type": "image",
+        "key": "gulei_rack",
+        "url": "assets/_atlas_lo/combat_spell_p2/gulei_rack.webp"
+      }
+    ]
+  }
+}

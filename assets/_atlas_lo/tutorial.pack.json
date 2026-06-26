@@ -1,0 +1,51 @@
+{
+  "tutorial": {
+    "files": [
+      {
+        "type": "image",
+        "key": "moon_hero_full",
+        "url": "assets/_atlas_lo/tutorial/moon_hero_full.webp"
+      },
+      {
+        "type": "image",
+        "key": "tile_moonlit_flagstone",
+        "url": "assets/_atlas_lo/tutorial/tile_moonlit_flagstone.webp"
+      },
+      {
+        "type": "image",
+        "key": "hero_disciple_portrait",
+        "url": "assets/_atlas_lo/tutorial/hero_disciple_portrait.webp"
+      },
+      {
+        "type": "image",
+        "key": "npc_elder_portrait",
+        "url": "assets/_atlas_lo/tutorial/npc_elder_portrait.webp"
+      },
+      {
+        "type": "image",
+        "key": "straw_dummy",
+        "url": "assets/_atlas_lo/tutorial/straw_dummy.webp"
+      },
+      {
+        "type": "image",
+        "key": "yueguang_phantom",
+        "url": "assets/_atlas_lo/tutorial/yueguang_phantom.webp"
+      },
+      {
+        "type": "image",
+        "key": "boundary_stone_lantern",
+        "url": "assets/_atlas_lo/tutorial/boundary_stone_lantern.webp"
+      },
+      {
+        "type": "image",
+        "key": "gu_evo_silhouette_yuehen",
+        "url": "assets/_atlas_lo/tutorial/gu_evo_silhouette_yuehen.webp"
+      },
+      {
+        "type": "image",
+        "key": "fx_moonbeam_shaft",
+        "url": "assets/_atlas_lo/tutorial/fx_moonbeam_shaft.webp"
+      }
+    ]
+  }
+}

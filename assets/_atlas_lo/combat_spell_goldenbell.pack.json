@@ -1,0 +1,26 @@
+{
+  "combat_spell_goldenbell": {
+    "files": [
+      {
+        "type": "spritesheet",
+        "key": "vfx_golden_bell_burst_sheet",
+        "url": "assets/vfx/golden_bell_burst.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "image",
+        "key": "golden_bell_dome",
+        "url": "assets/_atlas_lo/combat_spell_goldenbell/golden_bell_dome.webp"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_7",
+        "textureURL": "assets/vfx/_master/vfx_master_7.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_7.json"
+      }
+    ]
+  }
+}

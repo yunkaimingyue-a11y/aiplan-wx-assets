@@ -1,0 +1,66 @@
+{
+  "hub_relic_codex": {
+    "files": [
+      {
+        "type": "image",
+        "key": "relic_codex_living_stage_bg",
+        "url": "assets/_atlas_lo/hub_relic_codex/relic_codex_living_stage_bg.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_codex_sigil_ring",
+        "url": "assets/_atlas_lo/hub_relic_codex/relic_codex_sigil_ring.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_codex_detail_scroll",
+        "url": "assets/_atlas_lo/hub_relic_codex/relic_codex_detail_scroll.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_codex_shelf_slot_frame",
+        "url": "assets/_atlas_lo/hub_relic_codex/relic_codex_shelf_slot_frame.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_codex_spirit_wisp",
+        "url": "assets/_atlas_lo/hub_relic_codex/relic_codex_spirit_wisp.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_codex_resonance_halo",
+        "url": "assets/_atlas_lo/hub_relic_codex/relic_codex_resonance_halo.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_codex_selected_slot_flare",
+        "url": "assets/_atlas_lo/hub_relic_codex/relic_codex_selected_slot_flare.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_codex_detail_nameplate",
+        "url": "assets/_atlas_lo/hub_relic_codex/relic_codex_detail_nameplate.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_codex_select_burst",
+        "url": "assets/_atlas_lo/hub_relic_codex/relic_codex_select_burst.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_codex_equip_seal",
+        "url": "assets/_atlas_lo/hub_relic_codex/relic_codex_equip_seal.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_codex_awakened_orbit",
+        "url": "assets/_atlas_lo/hub_relic_codex/relic_codex_awakened_orbit.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_codex_locked_seal",
+        "url": "assets/_atlas_lo/hub_relic_codex/relic_codex_locked_seal.webp"
+      }
+    ]
+  }
+}

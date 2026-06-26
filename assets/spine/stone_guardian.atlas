@@ -1,0 +1,26 @@
+stone_guardian.png
+size: 685,872
+format: RGBA8888
+filter: Linear,Linear
+pma: false
+repeat: none
+handR
+  bounds: 343, 0, 334, 226
+  offsets: 0, 0, 334, 226
+  index: -1
+yz
+  bounds: 511, 230, 174, 90
+  offsets: 0, 0, 174, 90
+  index: -1
+head
+  bounds: 230, 343, 188, 164
+  offsets: 0, 0, 188, 164
+  index: -1
+handL
+  bounds: 0, 681, 309, 191
+  offsets: 0, 0, 309, 191
+  index: -1
+body
+  bounds: 0, 0, 252, 339
+  offsets: 0, 0, 252, 339
+  index: -1

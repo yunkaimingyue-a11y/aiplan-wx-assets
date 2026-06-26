@@ -1,0 +1,38 @@
+blight_priest.png
+size: 724,822
+format: RGBA8888
+filter: Linear,Linear
+pma: false
+repeat: none
+yz
+  bounds: 352, 516, 174, 90
+  offsets: 0, 0, 174, 90
+  index: -1
+Weapon_Staff
+  bounds: 0, 0, 512, 512
+  offsets: 0, 0, 512, 512
+  index: -1
+footRnew
+  bounds: 610, 352, 88, 138
+  offsets: 0, 0, 88, 138
+  index: -1
+handRnew
+  bounds: 254, 728, 180, 94
+  offsets: 0, 0, 180, 94
+  index: -1
+handLnew
+  bounds: 516, 254, 208, 94
+  offsets: 0, 0, 208, 94
+  index: -1
+head
+  bounds: 0, 516, 250, 250
+  offsets: 0, 0, 250, 250
+  index: -1
+body
+  bounds: 516, 0, 140, 210
+  offsets: 0, 0, 140, 210
+  index: -1
+footLnew
+  bounds: 494, 610, 84, 138
+  offsets: 0, 0, 84, 138
+  index: -1

@@ -1,0 +1,546 @@
+{
+  "hub": {
+    "files": [
+      {
+        "type": "image",
+        "key": "milestone_chest_closed",
+        "url": "assets/_atlas_lo/hub/milestone_chest_closed.webp"
+      },
+      {
+        "type": "image",
+        "key": "milestone_chest_open",
+        "url": "assets/_atlas_lo/hub/milestone_chest_open.webp"
+      },
+      {
+        "type": "image",
+        "key": "gu_box_key_shi",
+        "url": "assets/_atlas_lo/hub/gu_box_key_shi.webp"
+      },
+      {
+        "type": "image",
+        "key": "gu_box_key_xian",
+        "url": "assets/_atlas_lo/hub/gu_box_key_xian.webp"
+      },
+      {
+        "type": "image",
+        "key": "nav_tab_fangshi",
+        "url": "assets/_atlas_lo/hub/nav_tab_fangshi.webp"
+      },
+      {
+        "type": "image",
+        "key": "nav_tab_fabao",
+        "url": "assets/_atlas_lo/hub/nav_tab_fabao.webp"
+      },
+      {
+        "type": "image",
+        "key": "nav_tab_chuzhan",
+        "url": "assets/_atlas_lo/hub/nav_tab_chuzhan.webp"
+      },
+      {
+        "type": "image",
+        "key": "nav_tab_shilian",
+        "url": "assets/_atlas_lo/hub/nav_tab_shilian.webp"
+      },
+      {
+        "type": "image",
+        "key": "nav_tab_tianfu",
+        "url": "assets/_atlas_lo/hub/nav_tab_tianfu.webp"
+      },
+      {
+        "type": "image",
+        "key": "ui_btn_back",
+        "url": "assets/_atlas_lo/hub/ui_btn_back.webp"
+      },
+      {
+        "type": "image",
+        "key": "comm_libao",
+        "url": "assets/_atlas_lo/hub/comm_libao.webp"
+      },
+      {
+        "type": "image",
+        "key": "comm_yueka",
+        "url": "assets/_atlas_lo/hub/comm_yueka.webp"
+      },
+      {
+        "type": "image",
+        "key": "monthly_card_basic_art",
+        "url": "assets/_atlas_lo/hub/monthly_card_basic_art.webp"
+      },
+      {
+        "type": "image",
+        "key": "monthly_card_premium_art",
+        "url": "assets/_atlas_lo/hub/monthly_card_premium_art.webp"
+      },
+      {
+        "type": "image",
+        "key": "newbie_pack_banner_xianxia",
+        "url": "assets/_atlas_lo/hub/newbie_pack_banner_xianxia.webp"
+      },
+      {
+        "type": "image",
+        "key": "growth_fund_banner_xianxia",
+        "url": "assets/_atlas_lo/hub/growth_fund_banner_xianxia.webp"
+      },
+      {
+        "type": "image",
+        "key": "comm_jijin",
+        "url": "assets/_atlas_lo/hub/comm_jijin.webp"
+      },
+      {
+        "type": "image",
+        "key": "comm_tehui",
+        "url": "assets/_atlas_lo/hub/comm_tehui.webp"
+      },
+      {
+        "type": "image",
+        "key": "comm_renwu",
+        "url": "assets/_atlas_lo/hub/comm_renwu.webp"
+      },
+      {
+        "type": "image",
+        "key": "comm_daoyou",
+        "url": "assets/_atlas_lo/hub/comm_daoyou.webp"
+      },
+      {
+        "type": "image",
+        "key": "comm_chuwu",
+        "url": "assets/_atlas_lo/hub/comm_chuwu.webp"
+      },
+      {
+        "type": "image",
+        "key": "comm_huodong",
+        "url": "assets/_atlas_lo/hub/comm_huodong.webp"
+      },
+      {
+        "type": "image",
+        "key": "hub_icon_chapter_chest",
+        "url": "assets/_atlas_lo/hub/hub_icon_chapter_chest.webp"
+      },
+      {
+        "type": "image",
+        "key": "hub_icon_patrol_treasure",
+        "url": "assets/_atlas_lo/hub/hub_icon_patrol_treasure.webp"
+      },
+      {
+        "type": "image",
+        "key": "bg_hub_v2",
+        "url": "assets/_atlas_lo/hub/bg_hub_v2.webp"
+      },
+      {
+        "type": "image",
+        "key": "avatar_cultivator",
+        "url": "assets/_atlas_lo/hub/avatar_cultivator.webp"
+      },
+      {
+        "type": "image",
+        "key": "res_icon_lingshi",
+        "url": "assets/_atlas_lo/hub/res_icon_lingshi.webp"
+      },
+      {
+        "type": "image",
+        "key": "res_icon_xianyu",
+        "url": "assets/_atlas_lo/hub/res_icon_xianyu.webp"
+      },
+      {
+        "type": "image",
+        "key": "res_icon_zhenyuan",
+        "url": "assets/_atlas_lo/hub/res_icon_zhenyuan.webp"
+      },
+      {
+        "type": "image",
+        "key": "talent_icon_attack",
+        "url": "assets/_atlas_lo/hub/talent_icon_attack.webp"
+      },
+      {
+        "type": "image",
+        "key": "talent_icon_damage_reduction",
+        "url": "assets/_atlas_lo/hub/talent_icon_damage_reduction.webp"
+      },
+      {
+        "type": "image",
+        "key": "talent_icon_max_hp",
+        "url": "assets/_atlas_lo/hub/talent_icon_max_hp.webp"
+      },
+      {
+        "type": "image",
+        "key": "talent_icon_max_zhenyuan",
+        "url": "assets/_atlas_lo/hub/talent_icon_max_zhenyuan.webp"
+      },
+      {
+        "type": "image",
+        "key": "settings_cog",
+        "url": "assets/_atlas_lo/hub/settings_cog.webp"
+      },
+      {
+        "type": "image",
+        "key": "master_sigil_frame",
+        "url": "assets/_atlas_lo/hub/master_sigil_frame.webp"
+      },
+      {
+        "type": "image",
+        "key": "tree_tier_seal",
+        "url": "assets/_atlas_lo/hub/tree_tier_seal.webp"
+      },
+      {
+        "type": "image",
+        "key": "tree_node_plate",
+        "url": "assets/_atlas_lo/hub/tree_node_plate.webp"
+      },
+      {
+        "type": "image",
+        "key": "blessing_card_scroll",
+        "url": "assets/_atlas_lo/hub/blessing_card_scroll.webp"
+      },
+      {
+        "type": "image",
+        "key": "banner_class_section",
+        "url": "assets/_atlas_lo/hub/banner_class_section.webp"
+      },
+      {
+        "type": "image",
+        "key": "class_yuanqi_zong",
+        "url": "assets/_atlas_lo/hub/class_yuanqi_zong.webp"
+      },
+      {
+        "type": "image",
+        "key": "class_fentian_zong",
+        "url": "assets/_atlas_lo/hub/class_fentian_zong.webp"
+      },
+      {
+        "type": "image",
+        "key": "class_xueshi_zong",
+        "url": "assets/_atlas_lo/hub/class_xueshi_zong.webp"
+      },
+      {
+        "type": "image",
+        "key": "class_guwang_dao",
+        "url": "assets/_atlas_lo/hub/class_guwang_dao.webp"
+      },
+      {
+        "type": "image",
+        "key": "class_hunxiu_men",
+        "url": "assets/_atlas_lo/hub/class_hunxiu_men.webp"
+      },
+      {
+        "type": "image",
+        "key": "class_guyue_zong",
+        "url": "assets/_atlas_lo/hub/class_guyue_zong.webp"
+      },
+      {
+        "type": "image",
+        "key": "class_zilei_zong",
+        "url": "assets/_atlas_lo/hub/class_zilei_zong.webp"
+      },
+      {
+        "type": "image",
+        "key": "class_tuntianjiao_zong",
+        "url": "assets/_atlas_lo/hub/class_tuntianjiao_zong.webp"
+      },
+      {
+        "type": "image",
+        "key": "class_liuguang_zong",
+        "url": "assets/_atlas_lo/hub/class_liuguang_zong.webp"
+      },
+      {
+        "type": "image",
+        "key": "class_ranwen_zong",
+        "url": "assets/_atlas_lo/hub/class_ranwen_zong.webp"
+      },
+      {
+        "type": "image",
+        "key": "class_gouhun_zong",
+        "url": "assets/_atlas_lo/hub/class_gouhun_zong.webp"
+      },
+      {
+        "type": "image",
+        "key": "class_lishi_zong",
+        "url": "assets/_atlas_lo/hub/class_lishi_zong.webp"
+      },
+      {
+        "type": "image",
+        "key": "class_xuanbing_zong",
+        "url": "assets/_atlas_lo/hub/class_xuanbing_zong.webp"
+      },
+      {
+        "type": "image",
+        "key": "class_fenghuang_zong",
+        "url": "assets/_atlas_lo/hub/class_fenghuang_zong.webp"
+      },
+      {
+        "type": "image",
+        "key": "class_feiguang_zong",
+        "url": "assets/_atlas_lo/hub/class_feiguang_zong.webp"
+      },
+      {
+        "type": "image",
+        "key": "class_guibing_zong",
+        "url": "assets/_atlas_lo/hub/class_guibing_zong.webp"
+      },
+      {
+        "type": "image",
+        "key": "class_huashen_zong",
+        "url": "assets/_atlas_lo/hub/class_huashen_zong.webp"
+      },
+      {
+        "type": "image",
+        "key": "class_mengjing_zong",
+        "url": "assets/_atlas_lo/hub/class_mengjing_zong.webp"
+      },
+      {
+        "type": "image",
+        "key": "class_xumi_zong",
+        "url": "assets/_atlas_lo/hub/class_xumi_zong.webp"
+      },
+      {
+        "type": "image",
+        "key": "class_miaoshou_zong",
+        "url": "assets/_atlas_lo/hub/class_miaoshou_zong.webp"
+      },
+      {
+        "type": "image",
+        "key": "btn_enter_battle",
+        "url": "assets/_atlas_lo/hub/btn_enter_battle.webp"
+      },
+      {
+        "type": "image",
+        "key": "modal_frame_scroll",
+        "url": "assets/_atlas_lo/hub/modal_frame_scroll.webp"
+      },
+      {
+        "type": "image",
+        "key": "modal_frame_gubox",
+        "url": "assets/_atlas_lo/hub/modal_frame_gubox.webp"
+      },
+      {
+        "type": "image",
+        "key": "modal_frame_rubbing",
+        "url": "assets/_atlas_lo/hub/modal_frame_rubbing.webp"
+      },
+      {
+        "type": "image",
+        "key": "hub_array_endgame",
+        "url": "assets/_atlas_lo/hub/hub_array_endgame.webp"
+      },
+      {
+        "type": "image",
+        "key": "hub_phase_pillar",
+        "url": "assets/_atlas_lo/hub/hub_phase_pillar.webp"
+      },
+      {
+        "type": "image",
+        "key": "hub_phase_gubox_floating",
+        "url": "assets/_atlas_lo/hub/hub_phase_gubox_floating.webp"
+      },
+      {
+        "type": "image",
+        "key": "hub_phase_censer",
+        "url": "assets/_atlas_lo/hub/hub_phase_censer.webp"
+      },
+      {
+        "type": "image",
+        "key": "hub_phase_cauldron",
+        "url": "assets/_atlas_lo/hub/hub_phase_cauldron.webp"
+      },
+      {
+        "type": "image",
+        "key": "hub_phase_lotus_platform",
+        "url": "assets/_atlas_lo/hub/hub_phase_lotus_platform.webp"
+      },
+      {
+        "type": "image",
+        "key": "hub_phase_thunder_cloud",
+        "url": "assets/_atlas_lo/hub/hub_phase_thunder_cloud.webp"
+      },
+      {
+        "type": "image",
+        "key": "nav_icon_cultivation",
+        "url": "assets/_atlas_lo/hub/nav_icon_cultivation.webp"
+      },
+      {
+        "type": "image",
+        "key": "nav_icon_mastery",
+        "url": "assets/_atlas_lo/hub/nav_icon_mastery.webp"
+      },
+      {
+        "type": "image",
+        "key": "nav_icon_battlepass",
+        "url": "assets/_atlas_lo/hub/nav_icon_battlepass.webp"
+      },
+      {
+        "type": "image",
+        "key": "nav_icon_shop",
+        "url": "assets/_atlas_lo/hub/nav_icon_shop.webp"
+      },
+      {
+        "type": "image",
+        "key": "icon_lock_seal",
+        "url": "assets/_atlas_lo/hub/icon_lock_seal.webp"
+      },
+      {
+        "type": "image",
+        "key": "trial_icon_weekly",
+        "url": "assets/_atlas_lo/hub/trial_icon_weekly.webp"
+      },
+      {
+        "type": "image",
+        "key": "moon_phase_4_full",
+        "url": "assets/_atlas_lo/hub/moon_phase_4_full.webp"
+      },
+      {
+        "type": "image",
+        "key": "vfx_codex_zhusha_stamp",
+        "url": "assets/_atlas_lo/hub/vfx_codex_zhusha_stamp.webp"
+      },
+      {
+        "type": "image",
+        "key": "icon_codex_entry_jade_slip",
+        "url": "assets/_atlas_lo/hub/icon_codex_entry_jade_slip.webp"
+      },
+      {
+        "type": "image",
+        "key": "icon_relic_codex_entry",
+        "url": "assets/_atlas_lo/hub/icon_relic_codex_entry.webp"
+      },
+      {
+        "type": "image",
+        "key": "vfx_qi_rising_particle",
+        "url": "assets/_atlas_lo/hub/vfx_qi_rising_particle.webp"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_ui_click_0",
+        "url": "assets/audio/sfx_ui_click_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_ui_click_1",
+        "url": "assets/audio/sfx_ui_click_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_ui_click_2",
+        "url": "assets/audio/sfx_ui_click_2.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_turn_page_0",
+        "url": "assets/audio/sfx_turn_page_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_turn_page_1",
+        "url": "assets/audio/sfx_turn_page_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_turn_page_2",
+        "url": "assets/audio/sfx_turn_page_2.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_unlock_0",
+        "url": "assets/audio/sfx_unlock_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_unlock_1",
+        "url": "assets/audio/sfx_unlock_1.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_unlock_2",
+        "url": "assets/audio/sfx_unlock_2.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_enter_bloom",
+        "url": "assets/audio/sfx_enter_bloom.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_tab_switch",
+        "url": "assets/audio/sfx_tab_switch.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_back",
+        "url": "assets/audio/sfx_back.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_equip",
+        "url": "assets/audio/sfx_equip.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_unequip",
+        "url": "assets/audio/sfx_unequip.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_upgrade",
+        "url": "assets/audio/sfx_upgrade.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_merge",
+        "url": "assets/audio/sfx_merge.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_reroll",
+        "url": "assets/audio/sfx_reroll.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_purchase",
+        "url": "assets/audio/sfx_purchase.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_coins",
+        "url": "assets/audio/sfx_coins.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_denied",
+        "url": "assets/audio/sfx_denied.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_gacha_pull",
+        "url": "assets/audio/sfx_gacha_pull.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_chest_shake",
+        "url": "assets/audio/sfx_chest_shake.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_chest_open",
+        "url": "assets/audio/sfx_chest_open.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_reward_rare",
+        "url": "assets/audio/sfx_reward_rare.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_reward_legendary",
+        "url": "assets/audio/sfx_reward_legendary.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_settings_toggle",
+        "url": "assets/audio/sfx_settings_toggle.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_transition",
+        "url": "assets/audio/sfx_transition.ogg"
+      }
+    ]
+  }
+}

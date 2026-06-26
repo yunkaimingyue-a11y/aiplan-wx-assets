@@ -1,0 +1,84 @@
+{
+  "combat_chest_minigame": {
+    "files": [
+      {
+        "type": "image",
+        "key": "bagua_panel_bg_v1",
+        "url": "assets/_atlas_lo/combat_chest_minigame/bagua_panel_bg_v1.webp"
+      },
+      {
+        "type": "image",
+        "key": "cascade_panel_bg_v1",
+        "url": "assets/_atlas_lo/combat_chest_minigame/cascade_panel_bg_v1.webp"
+      },
+      {
+        "type": "image",
+        "key": "cascade_taoist_disc_v1",
+        "url": "assets/_atlas_lo/combat_chest_minigame/cascade_taoist_disc_v1.webp"
+      },
+      {
+        "type": "spritesheet",
+        "key": "cascade_card_back_v1",
+        "url": "assets/ui/cascade_card_back.png",
+        "frameConfig": {
+          "frameWidth": 1024,
+          "frameHeight": 1024
+        }
+      },
+      {
+        "type": "image",
+        "key": "cascade_calligraphy_v1",
+        "url": "assets/_atlas_lo/combat_chest_minigame/cascade_calligraphy_v1.webp"
+      },
+      {
+        "type": "image",
+        "key": "cascade_taiji_static_v1",
+        "url": "assets/_atlas_lo/combat_chest_minigame/cascade_taiji_static_v1.webp"
+      },
+      {
+        "type": "image",
+        "key": "cascade_dragon_single_v1",
+        "url": "assets/_atlas_lo/combat_chest_minigame/cascade_dragon_single_v1.webp"
+      },
+      {
+        "type": "image",
+        "key": "cascade_dragon_swarm_v1",
+        "url": "assets/_atlas_lo/combat_chest_minigame/cascade_dragon_swarm_v1.webp"
+      },
+      {
+        "type": "image",
+        "key": "cascade_chest_closed_v1",
+        "url": "assets/_atlas_lo/combat_chest_minigame/cascade_chest_closed_v1.webp"
+      },
+      {
+        "type": "image",
+        "key": "cascade_chest_open_v1",
+        "url": "assets/_atlas_lo/combat_chest_minigame/cascade_chest_open_v1.webp"
+      },
+      {
+        "type": "image",
+        "key": "cascade_chest_aura_v1",
+        "url": "assets/_atlas_lo/combat_chest_minigame/cascade_chest_aura_v1.webp"
+      },
+      {
+        "type": "image",
+        "key": "bagua_spin_button_v1",
+        "url": "assets/_atlas_lo/combat_chest_minigame/bagua_spin_button_v1.webp"
+      },
+      {
+        "type": "image",
+        "key": "bagua_corner_lock_v1",
+        "url": "assets/_atlas_lo/combat_chest_minigame/bagua_corner_lock_v1.webp"
+      },
+      {
+        "type": "spritesheet",
+        "key": "cascade_dice_v1",
+        "url": "assets/ui/cascade_dice.png",
+        "frameConfig": {
+          "frameWidth": 633,
+          "frameHeight": 672
+        }
+      }
+    ]
+  }
+}

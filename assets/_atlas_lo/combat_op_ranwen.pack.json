@@ -1,0 +1,41 @@
+{
+  "combat_op_ranwen": {
+    "files": [
+      {
+        "type": "atlas",
+        "key": "gu_creature_op_ranwen",
+        "textureURL": "assets/gu/gu_creature_op_ranwen.webp",
+        "atlasURL": "assets/gu/gu_creature_op_ranwen.json"
+      },
+      {
+        "type": "image",
+        "key": "plague_mist",
+        "url": "assets/_atlas_lo/combat_op_ranwen/plague_mist.webp"
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_ranwen_signature_burst_sheet",
+        "url": "assets/op_ranwen/ranwen_signature_burst.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "image",
+        "key": "opgu_ranwen_creator",
+        "url": "assets/_atlas_lo/combat_op_ranwen/opgu_ranwen_creator.webp"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_ranwen_plague_0",
+        "url": "assets/op_ranwen/sfx_ranwen_plague_0.ogg"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_ranwen_nest",
+        "url": "assets/audio/sfx_ranwen_nest.ogg"
+      }
+    ]
+  }
+}

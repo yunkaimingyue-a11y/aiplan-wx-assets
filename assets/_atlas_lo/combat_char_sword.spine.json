@@ -1,0 +1,12 @@
+[
+  {
+    "type": "spineJson",
+    "key": "sword_immortal-data",
+    "url": "assets/spine/sword_immortal.json"
+  },
+  {
+    "type": "spineAtlas",
+    "key": "sword_immortal-atlas",
+    "url": "assets/spine/sword_immortal.atlas"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "combat_class_guyue": {
+    "files": [
+      {
+        "type": "spritesheet",
+        "key": "vfx_moonlight_splash_sheet",
+        "url": "assets/vfx/moonlight_splash.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      }
+    ]
+  }
+}

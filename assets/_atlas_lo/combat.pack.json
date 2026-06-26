@@ -1,0 +1,581 @@
+{
+  "combat": {
+    "files": [
+      {
+        "type": "image",
+        "key": "dmgnum_tex",
+        "url": "assets/_atlas_lo/combat/dmgnum_tex.webp"
+      },
+      {
+        "type": "json",
+        "key": "dmgnum_fnt",
+        "url": "assets/fonts/dmgnum.fnt.json"
+      },
+      {
+        "type": "atlas",
+        "key": "shards_master",
+        "textureURL": "assets/vfx/shards/shards_master.webp",
+        "atlasURL": "assets/vfx/shards/shards_master.json"
+      },
+      {
+        "type": "atlas",
+        "key": "gu_master",
+        "textureURL": "assets/gu/gu_master.webp",
+        "atlasURL": "assets/gu/gu_master.json"
+      },
+      {
+        "type": "image",
+        "key": "yueguang_blade",
+        "url": "assets/_atlas_lo/combat/yueguang_blade.webp"
+      },
+      {
+        "type": "image",
+        "key": "centipede_minion",
+        "url": "assets/_atlas_lo/combat/centipede_minion.webp"
+      },
+      {
+        "type": "image",
+        "key": "talisman_paper",
+        "url": "assets/_atlas_lo/combat/talisman_paper.webp"
+      },
+      {
+        "type": "image",
+        "key": "projectile_flying_sword",
+        "url": "assets/_atlas_lo/combat/projectile_flying_sword.webp"
+      },
+      {
+        "type": "image",
+        "key": "boss_portrait_stone_guardian",
+        "url": "assets/_atlas_lo/combat/boss_portrait_stone_guardian.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_jishe",
+        "url": "assets/_atlas_lo/combat/card_icon_jishe.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_fengxing",
+        "url": "assets/_atlas_lo/combat/card_icon_fengxing.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_yuanqi",
+        "url": "assets/_atlas_lo/combat/card_icon_yuanqi.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_shehun",
+        "url": "assets/_atlas_lo/combat/card_icon_shehun.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_wudao",
+        "url": "assets/_atlas_lo/combat/card_icon_wudao.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_thunder_rune",
+        "url": "assets/_atlas_lo/combat/card_icon_thunder_rune.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_flying_sword_rune",
+        "url": "assets/_atlas_lo/combat/card_icon_flying_sword_rune.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_ice_rune",
+        "url": "assets/_atlas_lo/combat/card_icon_ice_rune.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_zhenmo_rune",
+        "url": "assets/_atlas_lo/combat/card_icon_zhenmo_rune.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_gulei_rune",
+        "url": "assets/_atlas_lo/combat/card_icon_gulei_rune.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_sigu_rune",
+        "url": "assets/_atlas_lo/combat/card_icon_sigu_rune.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_yinxing_rune",
+        "url": "assets/_atlas_lo/combat/card_icon_yinxing_rune.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_fengjuan_rune",
+        "url": "assets/_atlas_lo/combat/card_icon_fengjuan_rune.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_tanzhu_rune",
+        "url": "assets/_atlas_lo/combat/card_icon_tanzhu_rune.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_ningshen_fu",
+        "url": "assets/_atlas_lo/combat/card_icon_ningshen_fu.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_guangyu_fu",
+        "url": "assets/_atlas_lo/combat/card_icon_guangyu_fu.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_fenhua_fu",
+        "url": "assets/_atlas_lo/combat/card_icon_fenhua_fu.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_evo_thunder_rune",
+        "url": "assets/_atlas_lo/combat/card_icon_evo_thunder_rune.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_evo_flying_sword_rune",
+        "url": "assets/_atlas_lo/combat/card_icon_evo_flying_sword_rune.webp"
+      },
+      {
+        "type": "image",
+        "key": "xianguwu_skill_jinghong_arena",
+        "url": "assets/_atlas_lo/combat/xianguwu_skill_jinghong_arena.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_evo_golden_bell",
+        "url": "assets/_atlas_lo/combat/card_icon_evo_golden_bell.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_evo_zhenmo_rune",
+        "url": "assets/_atlas_lo/combat/card_icon_evo_zhenmo_rune.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_evo_dingshen_rune",
+        "url": "assets/_atlas_lo/combat/card_icon_evo_dingshen_rune.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_evo_xushi_rune",
+        "url": "assets/_atlas_lo/combat/card_icon_evo_xushi_rune.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_evo_gulei_rune",
+        "url": "assets/_atlas_lo/combat/card_icon_evo_gulei_rune.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_evo_sigu_rune",
+        "url": "assets/_atlas_lo/combat/card_icon_evo_sigu_rune.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_evo_yinxing_rune",
+        "url": "assets/_atlas_lo/combat/card_icon_evo_yinxing_rune.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_evo_fengjuan_rune",
+        "url": "assets/_atlas_lo/combat/card_icon_evo_fengjuan_rune.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_dingshen_rune",
+        "url": "assets/_atlas_lo/combat/card_icon_dingshen_rune.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_xushi_rune",
+        "url": "assets/_atlas_lo/combat/card_icon_xushi_rune.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_zhenyuan_amp",
+        "url": "assets/_atlas_lo/combat/card_icon_zhenyuan_amp.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_baoli",
+        "url": "assets/_atlas_lo/combat/card_icon_baoli.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_beishui",
+        "url": "assets/_atlas_lo/combat/card_icon_beishui.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_qisheng",
+        "url": "assets/_atlas_lo/combat/card_icon_qisheng.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_xuezhan",
+        "url": "assets/_atlas_lo/combat/card_icon_xuezhan.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_guyong",
+        "url": "assets/_atlas_lo/combat/card_icon_guyong.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_wanjun",
+        "url": "assets/_atlas_lo/combat/card_icon_wanjun.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_fatal_strike",
+        "url": "assets/_atlas_lo/combat/card_icon_fatal_strike.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_golden_bell",
+        "url": "assets/_atlas_lo/combat/card_icon_golden_bell.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_phantom_mirror",
+        "url": "assets/_atlas_lo/combat/card_icon_phantom_mirror.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_frame_common",
+        "url": "assets/_atlas_lo/combat/card_frame_common.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_frame_rare",
+        "url": "assets/_atlas_lo/combat/card_frame_rare.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_frame_epic",
+        "url": "assets/_atlas_lo/combat/card_frame_epic.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_frame_legendary",
+        "url": "assets/_atlas_lo/combat/card_frame_legendary.webp"
+      },
+      {
+        "type": "image",
+        "key": "levelup_rune_pip",
+        "url": "assets/_atlas_lo/combat/levelup_rune_pip.webp"
+      },
+      {
+        "type": "atlas",
+        "key": "combat_pickups",
+        "textureURL": "assets/icons/combat_pickups.webp",
+        "atlasURL": "assets/icons/combat_pickups.json"
+      },
+      {
+        "type": "image",
+        "key": "hud_icon_skull",
+        "url": "assets/_atlas_lo/combat/hud_icon_skull.webp"
+      },
+      {
+        "type": "image",
+        "key": "pickup_chest_closed_v1",
+        "url": "assets/_atlas_lo/combat/pickup_chest_closed_v1.webp"
+      },
+      {
+        "type": "image",
+        "key": "pickup_chest_open_v1",
+        "url": "assets/_atlas_lo/combat/pickup_chest_open_v1.webp"
+      },
+      {
+        "type": "image",
+        "key": "bagua_runestone_v2",
+        "url": "assets/_atlas_lo/combat/bagua_runestone_v2.webp"
+      },
+      {
+        "type": "image",
+        "key": "bagua_outer_ring_v1",
+        "url": "assets/_atlas_lo/combat/bagua_outer_ring_v1.webp"
+      },
+      {
+        "type": "image",
+        "key": "bagua_taiji_core_v1",
+        "url": "assets/_atlas_lo/combat/bagua_taiji_core_v1.webp"
+      },
+      {
+        "type": "image",
+        "key": "talisman_scrap_v1",
+        "url": "assets/_atlas_lo/combat/talisman_scrap_v1.webp"
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_chest_open_burst_sheet",
+        "url": "assets/vfx/chest_open_burst.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "image",
+        "key": "ground_fire_patch",
+        "url": "assets/_atlas_lo/combat/ground_fire_patch.webp"
+      },
+      {
+        "type": "image",
+        "key": "blood_pool_decal",
+        "url": "assets/_atlas_lo/combat/blood_pool_decal.webp"
+      },
+      {
+        "type": "image",
+        "key": "hazard_pool_poison",
+        "url": "assets/_atlas_lo/combat/hazard_pool_poison.webp"
+      },
+      {
+        "type": "image",
+        "key": "hazard_pool_blood",
+        "url": "assets/_atlas_lo/combat/hazard_pool_blood.webp"
+      },
+      {
+        "type": "image",
+        "key": "hazard_pool_lava",
+        "url": "assets/_atlas_lo/combat/hazard_pool_lava.webp"
+      },
+      {
+        "type": "image",
+        "key": "hazard_pool_ice",
+        "url": "assets/_atlas_lo/combat/hazard_pool_ice.webp"
+      },
+      {
+        "type": "image",
+        "key": "hazard_pool_bone",
+        "url": "assets/_atlas_lo/combat/hazard_pool_bone.webp"
+      },
+      {
+        "type": "image",
+        "key": "hazard_pool_gu_array",
+        "url": "assets/_atlas_lo/combat/hazard_pool_gu_array.webp"
+      },
+      {
+        "type": "image",
+        "key": "hazard_pool_baigushan_ritual",
+        "url": "assets/_atlas_lo/combat/hazard_pool_baigushan_ritual.webp"
+      },
+      {
+        "type": "image",
+        "key": "joystick_base",
+        "url": "assets/_atlas_lo/combat/joystick_base.webp"
+      },
+      {
+        "type": "image",
+        "key": "joystick_knob",
+        "url": "assets/_atlas_lo/combat/joystick_knob.webp"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_5",
+        "textureURL": "assets/vfx/_master/vfx_master_5.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_5.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_9",
+        "textureURL": "assets/vfx/_master/vfx_master_9.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_9.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_vfx_core_0",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_vfx_core_0.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_vfx_core_0.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_vfx_core_1",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_vfx_core_1.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_vfx_core_1.json"
+      },
+      {
+        "type": "audio",
+        "key": "bgm_combat_calm",
+        "url": "assets/audio/bgm_combat_calm.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "amb_forest",
+        "url": "assets/audio/amb_forest.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "amb_dungeon",
+        "url": "assets/audio/amb_dungeon.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "amb_village",
+        "url": "assets/audio/amb_village.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "amb_astral",
+        "url": "assets/audio/amb_astral.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "bgm_battle",
+        "url": "assets/audio/bgm_battle.m4a"
+      },
+      {
+        "type": "audio",
+        "key": "bgm_boss",
+        "url": "assets/audio/bgm_boss.m4a"
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_impact_ring_expand_sheet",
+        "url": "assets/vfx/impact_ring_expand.webp",
+        "frameConfig": {
+          "frameWidth": 144,
+          "frameHeight": 144
+        }
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_boss_enrage_aura",
+        "url": "assets/vfx/boss_enrage_aura.webp",
+        "frameConfig": {
+          "frameWidth": 128,
+          "frameHeight": 128
+        }
+      },
+      {
+        "type": "image",
+        "key": "freeze_ice_block_small",
+        "url": "assets/_atlas_lo/combat/freeze_ice_block_small.webp"
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_freeze_ice_shatter_sheet",
+        "url": "assets/vfx/freeze_ice_shatter.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "image",
+        "key": "freeze_ice_block_boss",
+        "url": "assets/_atlas_lo/combat/freeze_ice_block_boss.webp"
+      },
+      {
+        "type": "image",
+        "key": "burning_flame_wrap",
+        "url": "assets/_atlas_lo/combat/burning_flame_wrap.webp"
+      },
+      {
+        "type": "image",
+        "key": "burning_poison_wrap",
+        "url": "assets/_atlas_lo/combat/burning_poison_wrap.webp"
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_burning_ignite_burst_sheet",
+        "url": "assets/vfx/burning_ignite_burst.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_kill_seal_burst_sheet",
+        "url": "assets/vfx/kill_seal_burst.webp",
+        "frameConfig": {
+          "frameWidth": 256,
+          "frameHeight": 256
+        }
+      },
+      {
+        "type": "image",
+        "key": "chest_open_light_pillar",
+        "url": "assets/_atlas_lo/combat/chest_open_light_pillar.webp"
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_muzzle_void_sheet",
+        "url": "assets/vfx/muzzle_void.webp",
+        "frameConfig": {
+          "frameWidth": 144,
+          "frameHeight": 144
+        }
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_muzzle_ice_sheet",
+        "url": "assets/vfx/muzzle_ice.webp",
+        "frameConfig": {
+          "frameWidth": 144,
+          "frameHeight": 144
+        }
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_muzzle_moon_sheet",
+        "url": "assets/vfx/muzzle_moon.webp",
+        "frameConfig": {
+          "frameWidth": 112,
+          "frameHeight": 112
+        }
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_muzzle_metal_sheet",
+        "url": "assets/vfx/muzzle_metal.webp",
+        "frameConfig": {
+          "frameWidth": 112,
+          "frameHeight": 112
+        }
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_muzzle_soul_sheet",
+        "url": "assets/vfx/muzzle_soul.webp",
+        "frameConfig": {
+          "frameWidth": 144,
+          "frameHeight": 144
+        }
+      },
+      {
+        "type": "image",
+        "key": "blood_decal_pool",
+        "url": "assets/_atlas_lo/combat/blood_decal_pool.webp"
+      },
+      {
+        "type": "image",
+        "key": "blood_decal_fling",
+        "url": "assets/_atlas_lo/combat/blood_decal_fling.webp"
+      },
+      {
+        "type": "image",
+        "key": "blood_decal_spray",
+        "url": "assets/_atlas_lo/combat/blood_decal_spray.webp"
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_muzzle_poison_sheet",
+        "url": "assets/vfx/muzzle_poison.webp",
+        "frameConfig": {
+          "frameWidth": 144,
+          "frameHeight": 144
+        }
+      }
+    ]
+  }
+}

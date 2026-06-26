@@ -1,0 +1,12 @@
+{
+  "combat_spell_phantom": {
+    "files": [
+      {
+        "type": "atlas",
+        "key": "vfx_master_4",
+        "textureURL": "assets/vfx/_master/vfx_master_4.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_4.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "combat_map_qingmao_mountain": {
+    "files": [
+      {
+        "type": "image",
+        "key": "boundary_qingmao_old_tree",
+        "url": "assets/_atlas_lo/combat_map_qingmao_mountain/boundary_qingmao_old_tree.webp"
+      },
+      {
+        "type": "image",
+        "key": "boundary_qingmao_gu_stele",
+        "url": "assets/_atlas_lo/combat_map_qingmao_mountain/boundary_qingmao_gu_stele.webp"
+      },
+      {
+        "type": "image",
+        "key": "boundary_qingmao_reed_clump",
+        "url": "assets/_atlas_lo/combat_map_qingmao_mountain/boundary_qingmao_reed_clump.webp"
+      },
+      {
+        "type": "json",
+        "key": "sprite-manifest-qingmao_mountain",
+        "url": "assets/sprites/qingmao_mountain.json"
+      },
+      {
+        "type": "image",
+        "key": "qingmao_mountain__p0",
+        "url": "assets/sprites/qingmao_mountain__p0.webp"
+      },
+      {
+        "type": "image",
+        "key": "qingmao_mountain__p1",
+        "url": "assets/sprites/qingmao_mountain__p1.webp"
+      },
+      {
+        "type": "image",
+        "key": "qingmao_mountain__p2",
+        "url": "assets/sprites/qingmao_mountain__p2.webp"
+      },
+      {
+        "type": "image",
+        "key": "qingmao_mountain__p3",
+        "url": "assets/sprites/qingmao_mountain__p3.webp"
+      },
+      {
+        "type": "image",
+        "key": "qingmao_mountain__p4",
+        "url": "assets/sprites/qingmao_mountain__p4.webp"
+      },
+      {
+        "type": "image",
+        "key": "qingmao_mountain__p5",
+        "url": "assets/sprites/qingmao_mountain__p5.webp"
+      },
+      {
+        "type": "image",
+        "key": "qingmao_mountain__p6",
+        "url": "assets/sprites/qingmao_mountain__p6.webp"
+      },
+      {
+        "type": "image",
+        "key": "qingmao_mountain__p7",
+        "url": "assets/sprites/qingmao_mountain__p7.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,286 @@
+sword_immortal.png
+size: 974,1024
+format: RGBA8888
+filter: Linear,Linear
+pma: false
+repeat: none
+body
+  bounds: 474,1,91,106
+  offsets: 1,1,91,106
+  index: -1
+frame_007
+  bounds: 682,73,71,71
+  offsets: 1,1,71,71
+  index: -1
+Weapon_Spear
+  bounds: 1,338,134,134
+  offsets: 1,1,134,134
+  index: -1
+Weapon_Lasergun
+  bounds: 169,169,134,134
+  offsets: 1,1,134,134
+  index: -1
+dgh5_006
+  bounds: 73,754,71,71
+  offsets: 1,1,71,71
+  index: -1
+dgh5_014
+  bounds: 711,169,71,71
+  offsets: 1,1,71,71
+  index: -1
+head_08
+  bounds: 857,169,80,62
+  offsets: 1,1,80,62
+  index: -1
+frame_004
+  bounds: 169,784,71,71
+  offsets: 1,1,71,71
+  index: -1
+Weapon_Gatlinggun
+  bounds: 169,305,134,134
+  offsets: 1,1,134,134
+  index: -1
+frame_015
+  bounds: 726,622,71,71
+  offsets: 1,1,71,71
+  index: -1
+frame_009
+  bounds: 622,798,71,71
+  offsets: 1,1,71,71
+  index: -1
+head_04
+  bounds: 169,938,80,62
+  offsets: 1,1,80,62
+  index: -1
+frame_014
+  bounds: 695,726,71,71
+  offsets: 1,1,71,71
+  index: -1
+Weapon_Bowstring
+  bounds: 136,338,1,73
+  offsets: 1,1,1,73
+  index: -1
+dgh5_012
+  bounds: 741,467,71,71
+  offsets: 1,1,71,71
+  index: -1
+dgh5_010
+  bounds: 467,814,71,71
+  offsets: 1,1,71,71
+  index: -1
+daoguang0110
+  bounds: 566,576,71,78
+  offsets: 1,1,71,78
+  index: -1
+dgh5_004
+  bounds: 761,1,71,71
+  offsets: 1,1,71,71
+  index: -1
+head_09
+  bounds: 871,622,80,62
+  offsets: 1,1,80,62
+  index: -1
+daoguang0112
+  bounds: 609,1,71,78
+  offsets: 1,1,71,78
+  index: -1
+frame_005
+  bounds: 1,834,71,71
+  offsets: 1,1,71,71
+  index: -1
+daoguang0104
+  bounds: 1,682,71,78
+  offsets: 1,1,71,78
+  index: -1
+head
+  bounds: 373,744,82,63
+  offsets: 1,1,82,63
+  index: -1
+head_03
+  bounds: 622,952,80,62
+  offsets: 1,1,80,62
+  index: -1
+dgh5_002
+  bounds: 784,242,71,71
+  offsets: 1,1,71,71
+  index: -1
+tail
+  bounds: 576,305,94,92
+  offsets: 1,1,94,92
+  index: -1
+Weapon_Shield
+  bounds: 305,169,134,134
+  offsets: 1,1,134,134
+  index: -1
+Weapon_Machinegun
+  bounds: 169,440,134,134
+  offsets: 1,1,134,134
+  index: -1
+Weapon_Arrow
+  bounds: 1,1,168,168
+  offsets: 1,1,168,168
+  index: -1
+frame_011
+  bounds: 242,857,71,71
+  offsets: 1,1,71,71
+  index: -1
+daoguang0108
+  bounds: 79,609,71,78
+  offsets: 1,1,71,78
+  index: -1
+daoguang0106
+  bounds: 653,549,71,78
+  offsets: 1,1,71,78
+  index: -1
+frame_001
+  bounds: 798,695,71,71
+  offsets: 1,1,71,71
+  index: -1
+qjps_004
+  bounds: 338,136,67,23
+  offsets: 1,1,67,23
+  index: -1
+footL1
+  bounds: 305,671,67,127
+  offsets: 1,1,67,127
+  index: -1
+Weapon_HandGun
+  bounds: 305,305,134,134
+  offsets: 1,1,134,134
+  index: -1
+head_02
+  bounds: 871,768,80,62
+  offsets: 1,1,80,62
+  index: -1
+Weapon_Bang
+  bounds: 305,440,134,134
+  offsets: 1,1,134,134
+  index: -1
+Weapon_DoubleEdged
+  bounds: 338,1,134,134
+  offsets: 1,1,134,134
+  index: -1
+handL
+  bounds: 467,653,81,87
+  offsets: 1,1,81,87
+  index: -1
+head_05
+  bounds: 768,952,80,62
+  offsets: 1,1,80,62
+  index: -1
+frame_013
+  bounds: 695,871,71,71
+  offsets: 1,1,71,71
+  index: -1
+Weapon_Sword
+  bounds: 1,169,168,168
+  offsets: 1,1,168,168
+  index: -1
+qjps_000
+  bounds: 474,136,67,23
+  offsets: 1,1,67,23
+  index: -1
+Weapon_Dagger
+  bounds: 1,474,134,134
+  offsets: 1,1,134,134
+  index: -1
+frame_002
+  bounds: 768,798,71,71
+  offsets: 1,1,71,71
+  index: -1
+handR
+  bounds: 576,467,76,98
+  offsets: 1,1,76,98
+  index: -1
+frame_012
+  bounds: 805,549,71,71
+  offsets: 1,1,71,71
+  index: -1
+frame_010
+  bounds: 549,878,71,71
+  offsets: 1,1,71,71
+  index: -1
+qjps_005
+  bounds: 857,314,67,23
+  offsets: 1,1,67,23
+  index: -1
+qjps_002
+  bounds: 338,857,67,23
+  offsets: 1,1,67,23
+  index: -1
+Weapon_Staff
+  bounds: 169,1,168,168
+  offsets: 1,1,168,168
+  index: -1
+dgxz
+  bounds: 1,975,33,33
+  offsets: 1,1,33,33
+  index: -1
+frame_003
+  bounds: 809,373,71,71
+  offsets: 1,1,71,71
+  index: -1
+Weapon_BigAxe
+  bounds: 440,169,134,134
+  offsets: 1,1,134,134
+  index: -1
+frame_008
+  bounds: 373,881,71,71
+  offsets: 1,1,71,71
+  index: -1
+head_06
+  bounds: 830,871,80,62
+  offsets: 1,1,80,62
+  index: -1
+frame_006
+  bounds: 827,73,71,71
+  offsets: 1,1,71,71
+  index: -1
+yz
+  bounds: 24,906,46,24
+  offsets: 1,1,46,24
+  index: -1
+head_07
+  bounds: 881,446,80,62
+  offsets: 1,1,80,62
+  index: -1
+qjps_003
+  bounds: 881,338,67,23
+  offsets: 1,1,67,23
+  index: -1
+daoguang0116
+  bounds: 549,726,71,78
+  offsets: 1,1,71,78
+  index: -1
+Weapon_Bomb
+  bounds: 169,576,134,134
+  offsets: 1,1,134,134
+  index: -1
+head_01
+  bounds: 446,962,80,62
+  offsets: 1,1,80,62
+  index: -1
+dgh5_008
+  bounds: 73,900,71,71
+  offsets: 1,1,71,71
+  index: -1
+qjps_001
+  bounds: 906,1,67,23
+  offsets: 1,1,67,23
+  index: -1
+bodyS_L
+  bounds: 440,305,73,138
+  offsets: 1,1,73,138
+  index: -1
+footL
+  bounds: 398,576,67,127
+  offsets: 1,1,67,127
+  index: -1
+footR
+  bounds: 576,169,73,127
+  offsets: 1,1,73,127
+  index: -1
+daoguang0114
+  bounds: 671,373,71,78
+  offsets: 1,1,71,78
+  index: -1

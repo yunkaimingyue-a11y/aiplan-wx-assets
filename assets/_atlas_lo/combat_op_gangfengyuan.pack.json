@@ -1,0 +1,20 @@
+{
+  "combat_op_gangfengyuan": {
+    "files": [
+      {
+        "type": "spritesheet",
+        "key": "gangfeng_fan_sheet",
+        "url": "assets/op_gangfengyuan/gangfeng_fan_sheet.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "audio",
+        "key": "sfx_gangfeng_fan",
+        "url": "assets/op_gangfengyuan/sfx_gangfeng_fan.ogg"
+      }
+    ]
+  }
+}

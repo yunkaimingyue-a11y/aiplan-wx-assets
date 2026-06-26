@@ -1,0 +1,161 @@
+{
+  "shared": {
+    "files": [
+      {
+        "type": "audio",
+        "key": "sfx_modal_open",
+        "url": "assets/audio/sfx_modal_open.ogg"
+      },
+      {
+        "type": "image",
+        "key": "milestone_callback_scroll",
+        "url": "assets/_atlas_lo/shared/milestone_callback_scroll.webp"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_carousel_swap",
+        "url": "assets/audio/sfx_carousel_swap.ogg"
+      },
+      {
+        "type": "image",
+        "key": "title_plate_pause",
+        "url": "assets/_atlas_lo/shared/title_plate_pause.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_gu_awakening",
+        "url": "assets/_atlas_lo/shared/card_icon_gu_awakening.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_firescorpion_awakening",
+        "url": "assets/_atlas_lo/shared/card_icon_firescorpion_awakening.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_blood_corpse_awakening",
+        "url": "assets/_atlas_lo/shared/card_icon_blood_corpse_awakening.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_centipede_awakening",
+        "url": "assets/_atlas_lo/shared/card_icon_centipede_awakening.webp"
+      },
+      {
+        "type": "image",
+        "key": "card_icon_noohun_awakening",
+        "url": "assets/_atlas_lo/shared/card_icon_noohun_awakening.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_icon_shixie_fu",
+        "url": "assets/_atlas_lo/shared/relic_icon_shixie_fu.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_icon_xuling_fu",
+        "url": "assets/_atlas_lo/shared/relic_icon_xuling_fu.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_icon_hanshuang_yin",
+        "url": "assets/_atlas_lo/shared/relic_icon_hanshuang_yin.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_icon_ranhun_jue",
+        "url": "assets/_atlas_lo/shared/relic_icon_ranhun_jue.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_icon_sheying_fu",
+        "url": "assets/_atlas_lo/shared/relic_icon_sheying_fu.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_icon_qianyan_fu",
+        "url": "assets/_atlas_lo/shared/relic_icon_qianyan_fu.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_icon_fuyou_ling",
+        "url": "assets/_atlas_lo/shared/relic_icon_fuyou_ling.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_icon_leiyin_zi",
+        "url": "assets/_atlas_lo/shared/relic_icon_leiyin_zi.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_icon_louyi_fu",
+        "url": "assets/_atlas_lo/shared/relic_icon_louyi_fu.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_icon_zhenwo_jing",
+        "url": "assets/_atlas_lo/shared/relic_icon_zhenwo_jing.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_icon_guwang_ling",
+        "url": "assets/_atlas_lo/shared/relic_icon_guwang_ling.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_icon_qiansi_jie",
+        "url": "assets/_atlas_lo/shared/relic_icon_qiansi_jie.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_icon_fengqun_hao",
+        "url": "assets/_atlas_lo/shared/relic_icon_fengqun_hao.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_icon_fentian_zhong",
+        "url": "assets/_atlas_lo/shared/relic_icon_fentian_zhong.webp"
+      },
+      {
+        "type": "image",
+        "key": "relic_icon_shihun_ping",
+        "url": "assets/_atlas_lo/shared/relic_icon_shihun_ping.webp"
+      },
+      {
+        "type": "image",
+        "key": "particle_glow_soft",
+        "url": "assets/_atlas_lo/shared/particle_glow_soft.webp"
+      },
+      {
+        "type": "image",
+        "key": "particle_spark",
+        "url": "assets/_atlas_lo/shared/particle_spark.webp"
+      },
+      {
+        "type": "image",
+        "key": "particle_ember",
+        "url": "assets/_atlas_lo/shared/particle_ember.webp"
+      },
+      {
+        "type": "image",
+        "key": "particle_smoke_wisp",
+        "url": "assets/_atlas_lo/shared/particle_smoke_wisp.webp"
+      },
+      {
+        "type": "image",
+        "key": "touch_tap_ripple",
+        "url": "assets/_atlas_lo/shared/touch_tap_ripple.webp"
+      },
+      {
+        "type": "image",
+        "key": "touch_hold_aura",
+        "url": "assets/_atlas_lo/shared/touch_hold_aura.webp"
+      },
+      {
+        "type": "image",
+        "key": "touch_swipe_trail",
+        "url": "assets/_atlas_lo/shared/touch_swipe_trail.webp"
+      }
+    ]
+  }
+}

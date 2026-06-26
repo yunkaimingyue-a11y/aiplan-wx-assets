@@ -1,0 +1,65 @@
+{
+  "hub_shop": {
+    "files": [
+      {
+        "type": "image",
+        "key": "shop_icon_ad",
+        "url": "assets/_atlas_lo/hub_shop/shop_icon_ad.webp"
+      },
+      {
+        "type": "image",
+        "key": "shop_icon_lingshi",
+        "url": "assets/_atlas_lo/hub_shop/shop_icon_lingshi.webp"
+      },
+      {
+        "type": "image",
+        "key": "shop_icon_lingshi_s",
+        "url": "assets/_atlas_lo/hub_shop/shop_icon_lingshi_s.webp"
+      },
+      {
+        "type": "image",
+        "key": "shop_icon_lingshi_m",
+        "url": "assets/_atlas_lo/hub_shop/shop_icon_lingshi_m.webp"
+      },
+      {
+        "type": "image",
+        "key": "shop_icon_lingshi_l",
+        "url": "assets/_atlas_lo/hub_shop/shop_icon_lingshi_l.webp"
+      },
+      {
+        "type": "image",
+        "key": "shop_icon_xianyu",
+        "url": "assets/_atlas_lo/hub_shop/shop_icon_xianyu.webp"
+      },
+      {
+        "type": "image",
+        "key": "shop_icon_xianyu_s",
+        "url": "assets/_atlas_lo/hub_shop/shop_icon_xianyu_s.webp"
+      },
+      {
+        "type": "image",
+        "key": "shop_icon_xianyu_m",
+        "url": "assets/_atlas_lo/hub_shop/shop_icon_xianyu_m.webp"
+      },
+      {
+        "type": "image",
+        "key": "shop_icon_xianyu_l",
+        "url": "assets/_atlas_lo/hub_shop/shop_icon_xianyu_l.webp"
+      },
+      {
+        "type": "audio",
+        "key": "sfx_shop_purchase",
+        "url": "assets/audio/sfx_shop_purchase.ogg"
+      },
+      {
+        "type": "spritesheet",
+        "key": "vfx_shop_purchase_burst_sheet",
+        "url": "assets/vfx/shop_purchase_burst.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      }
+    ]
+  }
+}

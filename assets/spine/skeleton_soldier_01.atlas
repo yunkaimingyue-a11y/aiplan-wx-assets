@@ -1,0 +1,34 @@
+skeleton_soldier_01.png
+size: 730,823
+format: RGBA8888
+filter: Linear,Linear
+pma: false
+repeat: none
+yz
+  bounds: 556, 423, 174, 90
+  offsets: 0, 0, 174, 90
+  index: -1
+body
+  bounds: 0, 337, 200, 210
+  offsets: 0, 0, 200, 210
+  index: -1
+handL
+  bounds: 204, 556, 215, 130
+  offsets: 0, 0, 215, 130
+  index: -1
+handR
+  bounds: 337, 204, 215, 135
+  offsets: 0, 0, 215, 135
+  index: -1
+footL
+  bounds: 0, 665, 110, 158
+  offsets: 0, 0, 110, 158
+  index: -1
+head
+  bounds: 0, 0, 333, 280
+  offsets: 0, 0, 333, 280
+  index: -1
+footR
+  bounds: 551, 0, 110, 160
+  offsets: 0, 0, 110, 160
+  index: -1

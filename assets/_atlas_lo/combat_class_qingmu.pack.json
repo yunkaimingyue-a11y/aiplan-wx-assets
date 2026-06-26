@@ -1,0 +1,17 @@
+{
+  "combat_class_qingmu": {
+    "files": [
+      {
+        "type": "atlas",
+        "key": "gu_creature_qingmu",
+        "textureURL": "assets/gu/gu_creature_qingmu.webp",
+        "atlasURL": "assets/gu/gu_creature_qingmu.json"
+      },
+      {
+        "type": "image",
+        "key": "opgu_qingmu_creator",
+        "url": "assets/_atlas_lo/combat_class_qingmu/opgu_qingmu_creator.webp"
+      }
+    ]
+  }
+}

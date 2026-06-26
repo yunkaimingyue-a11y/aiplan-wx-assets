@@ -1,0 +1,294 @@
+snow_archer.png
+size: 986,1024
+format: RGBA8888
+filter: Linear,Linear
+pma: false
+repeat: none
+body
+  bounds: 576,156,84,98
+  offsets: 1,1,84,98
+  index: -1
+frame_007
+  bounds: 75,742,74,74
+  offsets: 1,1,74,74
+  index: -1
+Weapon_Spear
+  bounds: 1,311,139,139
+  offsets: 1,1,139,139
+  index: -1
+Weapon_Lasergun
+  bounds: 156,156,139,139
+  offsets: 1,1,139,139
+  index: -1
+dgh5_006
+  bounds: 709,623,74,74
+  offsets: 1,1,74,74
+  index: -1
+dgh5_014
+  bounds: 623,784,74,74
+  offsets: 1,1,74,74
+  index: -1
+head_08
+  bounds: 859,623,74,57
+  offsets: 1,1,74,57
+  index: -1
+frame_004
+  bounds: 719,459,74,74
+  offsets: 1,1,74,74
+  index: -1
+Weapon_Gatlinggun
+  bounds: 156,296,139,139
+  offsets: 1,1,139,139
+  index: -1
+frame_015
+  bounds: 459,794,74,74
+  offsets: 1,1,74,74
+  index: -1
+frame_009
+  bounds: 730,296,74,74
+  offsets: 1,1,74,74
+  index: -1
+head_04
+  bounds: 623,934,74,57
+  offsets: 1,1,74,57
+  index: -1
+frame_014
+  bounds: 296,805,74,74
+  offsets: 1,1,74,74
+  index: -1
+Weapon_Bowstring
+  bounds: 81,664,1,76
+  offsets: 1,1,1,76
+  index: -1
+hairS
+  bounds: 451,1,80,130
+  offsets: 1,1,80,130
+  index: -1
+dgh5_012
+  bounds: 742,150,74,74
+  offsets: 1,1,74,74
+  index: -1
+dgh5_010
+  bounds: 150,818,74,74
+  offsets: 1,1,74,74
+  index: -1
+daoguang0110
+  bounds: 1,667,74,80
+  offsets: 1,1,74,80
+  index: -1
+dgh5_004
+  bounds: 749,1,74,74
+  offsets: 1,1,74,74
+  index: -1
+head_09
+  bounds: 859,774,74,57
+  offsets: 1,1,74,57
+  index: -1
+txyh
+  bounds: 24,899,35,35
+  offsets: 1,1,35,35
+  index: -1
+daoguang0112
+  bounds: 634,548,74,80
+  offsets: 1,1,74,80
+  index: -1
+frame_005
+  bounds: 1,824,74,74
+  offsets: 1,1,74,74
+  index: -1
+daoguang0104
+  bounds: 548,709,74,80
+  offsets: 1,1,74,80
+  index: -1
+head
+  bounds: 225,742,75,58
+  offsets: 1,1,75,58
+  index: -1
+head_03
+  bounds: 774,934,74,57
+  offsets: 1,1,74,57
+  index: -1
+dgh5_002
+  bounds: 784,698,74,74
+  offsets: 1,1,74,74
+  index: -1
+tail
+  bounds: 296,644,87,85
+  offsets: 1,1,87,85
+  index: -1
+Weapon_Shield
+  bounds: 296,156,139,139
+  offsets: 1,1,139,139
+  index: -1
+Weapon_Machinegun
+  bounds: 156,436,139,139
+  offsets: 1,1,139,139
+  index: -1
+Weapon_Arrow
+  bounds: 1,1,154,154
+  offsets: 1,1,154,154
+  index: -1
+frame_011
+  bounds: 698,859,74,74
+  offsets: 1,1,74,74
+  index: -1
+daoguang0108
+  bounds: 630,634,74,80
+  offsets: 1,1,74,80
+  index: -1
+daoguang0106
+  bounds: 644,384,74,80
+  offsets: 1,1,74,80
+  index: -1
+frame_001
+  bounds: 774,784,74,74
+  offsets: 1,1,74,74
+  index: -1
+qjps_004
+  bounds: 81,591,69,23
+  offsets: 1,1,69,23
+  index: -1
+Weapon_HandGun
+  bounds: 296,296,139,139
+  offsets: 1,1,139,139
+  index: -1
+head_02
+  bounds: 831,859,74,57
+  offsets: 1,1,74,57
+  index: -1
+Weapon_DoubleEdged
+  bounds: 296,436,139,139
+  offsets: 1,1,139,139
+  index: -1
+handL
+  bounds: 591,1,75,80
+  offsets: 1,1,75,80
+  index: -1
+head_05
+  bounds: 869,459,74,57
+  offsets: 1,1,74,57
+  index: -1
+frame_013
+  bounds: 791,548,74,74
+  offsets: 1,1,74,74
+  index: -1
+Weapon_Sword
+  bounds: 1,156,154,154
+  offsets: 1,1,154,154
+  index: -1
+qjps_000
+  bounds: 893,300,69,23
+  offsets: 1,1,69,23
+  index: -1
+Weapon_Dagger
+  bounds: 311,1,139,139
+  offsets: 1,1,139,139
+  index: -1
+Weapon_Bat
+  bounds: 1,451,139,139
+  offsets: 1,1,139,139
+  index: -1
+frame_002
+  bounds: 548,866,74,74
+  offsets: 1,1,74,74
+  index: -1
+handR
+  bounds: 477,634,70,90
+  offsets: 1,1,70,90
+  index: -1
+frame_012
+  bounds: 801,384,74,74
+  offsets: 1,1,74,74
+  index: -1
+frame_010
+  bounds: 384,876,74,74
+  offsets: 1,1,74,74
+  index: -1
+qjps_005
+  bounds: 300,963,69,23
+  offsets: 1,1,69,23
+  index: -1
+qjps_002
+  bounds: 899,1,69,23
+  offsets: 1,1,69,23
+  index: -1
+Weapon_Staff
+  bounds: 156,1,154,154
+  offsets: 1,1,154,154
+  index: -1
+dgxz
+  bounds: 325,893,35,35
+  offsets: 1,1,35,35
+  index: -1
+frame_003
+  bounds: 818,75,74,74
+  offsets: 1,1,74,74
+  index: -1
+Weapon_BigAxe
+  bounds: 436,156,139,139
+  offsets: 1,1,139,139
+  index: -1
+frame_008
+  bounds: 75,893,74,74
+  offsets: 1,1,74,74
+  index: -1
+head_06
+  bounds: 459,944,74,57
+  offsets: 1,1,74,57
+  index: -1
+frame_006
+  bounds: 818,225,74,74
+  offsets: 1,1,74,74
+  index: -1
+yz
+  bounds: 616,81,47,24
+  offsets: 1,1,47,24
+  index: -1
+head_07
+  bounds: 893,150,74,57
+  offsets: 1,1,74,57
+  index: -1
+qjps_003
+  bounds: 1,970,69,23
+  offsets: 1,1,69,23
+  index: -1
+daoguang0116
+  bounds: 384,719,74,80
+  offsets: 1,1,74,80
+  index: -1
+Weapon_Bomb
+  bounds: 156,576,139,139
+  offsets: 1,1,139,139
+  index: -1
+head_01
+  bounds: 150,967,74,57
+  offsets: 1,1,74,57
+  index: -1
+hairM
+  bounds: 576,477,57,114
+  offsets: 1,1,57,114
+  index: -1
+dgh5_008
+  bounds: 225,893,74,74
+  offsets: 1,1,74,74
+  index: -1
+qjps_001
+  bounds: 917,831,69,23
+  offsets: 1,1,69,23
+  index: -1
+bodyS_L
+  bounds: 436,296,75,143
+  offsets: 1,1,75,143
+  index: -1
+footL
+  bounds: 414,576,62,117
+  offsets: 1,1,62,117
+  index: -1
+footR
+  bounds: 576,296,67,117
+  offsets: 1,1,67,117
+  index: -1
+daoguang0114
+  bounds: 667,75,74,80
+  offsets: 1,1,74,80
+  index: -1

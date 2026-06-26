@@ -1,0 +1,32 @@
+{
+  "combat_class_xueshi": {
+    "files": [
+      {
+        "type": "spritesheet",
+        "key": "vfx_xueshi_blood_burst_sheet",
+        "url": "assets/vfx/xueshi_blood_burst.webp",
+        "frameConfig": {
+          "frameWidth": 272,
+          "frameHeight": 272
+        }
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_xueshi_0",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_xueshi_0.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_xueshi_0.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_xueshi_1",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_xueshi_1.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_xueshi_1.json"
+      },
+      {
+        "type": "image",
+        "key": "vfx_blood_corpse_residue_decal",
+        "url": "assets/_atlas_lo/combat_class_xueshi/vfx_blood_corpse_residue_decal.webp"
+      }
+    ]
+  }
+}

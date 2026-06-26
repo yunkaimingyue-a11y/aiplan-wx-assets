@@ -1,0 +1,66 @@
+{
+  "hub_trials": {
+    "files": [
+      {
+        "type": "image",
+        "key": "trial_icon_abyss",
+        "url": "assets/_atlas_lo/hub_trials/trial_icon_abyss.webp"
+      },
+      {
+        "type": "image",
+        "key": "trial_icon_daily",
+        "url": "assets/_atlas_lo/hub_trials/trial_icon_daily.webp"
+      },
+      {
+        "type": "image",
+        "key": "trial_icon_boss",
+        "url": "assets/_atlas_lo/hub_trials/trial_icon_boss.webp"
+      },
+      {
+        "type": "image",
+        "key": "trial_mainline_banner",
+        "url": "assets/_atlas_lo/hub_trials/trial_mainline_banner.webp"
+      },
+      {
+        "type": "image",
+        "key": "trial_daily_banner",
+        "url": "assets/_atlas_lo/hub_trials/trial_daily_banner.webp"
+      },
+      {
+        "type": "image",
+        "key": "trial_abyss_banner",
+        "url": "assets/_atlas_lo/hub_trials/trial_abyss_banner.webp"
+      },
+      {
+        "type": "image",
+        "key": "trial_endless_banner",
+        "url": "assets/_atlas_lo/hub_trials/trial_endless_banner.webp"
+      },
+      {
+        "type": "image",
+        "key": "trial_weekly_banner",
+        "url": "assets/_atlas_lo/hub_trials/trial_weekly_banner.webp"
+      },
+      {
+        "type": "image",
+        "key": "trial_boss_banner",
+        "url": "assets/_atlas_lo/hub_trials/trial_boss_banner.webp"
+      },
+      {
+        "type": "image",
+        "key": "trial_dps_banner",
+        "url": "assets/_atlas_lo/hub_trials/trial_dps_banner.webp"
+      },
+      {
+        "type": "image",
+        "key": "trial_special_banner",
+        "url": "assets/_atlas_lo/hub_trials/trial_special_banner.webp"
+      },
+      {
+        "type": "image",
+        "key": "trial_longterm_banner",
+        "url": "assets/_atlas_lo/hub_trials/trial_longterm_banner.webp"
+      }
+    ]
+  }
+}

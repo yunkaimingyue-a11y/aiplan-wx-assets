@@ -1,0 +1,39 @@
+{
+  "combat_class_huashen": {
+    "files": [
+      {
+        "type": "atlas",
+        "key": "gu_creature_huashen",
+        "textureURL": "assets/gu/gu_creature_huashen.webp",
+        "atlasURL": "assets/gu/gu_creature_huashen.json"
+      },
+      {
+        "type": "image",
+        "key": "huashen_zhenshen_form",
+        "url": "assets/_atlas_lo/combat_class_huashen/huashen_zhenshen_form.webp"
+      },
+      {
+        "type": "image",
+        "key": "opgu_huashen_creator",
+        "url": "assets/_atlas_lo/combat_class_huashen/opgu_huashen_creator.webp"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_huashen_0",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_huashen_0.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_huashen_0.json"
+      },
+      {
+        "type": "atlas",
+        "key": "vfx_master_combat_class_huashen_1",
+        "textureURL": "assets/vfx/_master/vfx_master_combat_class_huashen_1.webp",
+        "atlasURL": "assets/vfx/_master/vfx_master_combat_class_huashen_1.json"
+      },
+      {
+        "type": "image",
+        "key": "vfx_huashen_residue_decal",
+        "url": "assets/_atlas_lo/combat_class_huashen/vfx_huashen_residue_decal.webp"
+      }
+    ]
+  }
+}
